@@ -25,11 +25,25 @@ Every video for the channel Money Simply Told (@MoneySimplyTold-MST) must follow
 Avoid: stock tips, crypto trading, daily market news.
 
 ## Video structure
-1. Hook (first 3 to 5 seconds): open with suspense or a surprising question.
-2. Short introduction (5 to 10 seconds): what we will learn today and why it matters.
-3. Explain through examples: real-life characters and situations (a salary, a credit card bill), never textbook language.
-4. Every line must raise interest: new questions and twists throughout, so the viewer watches to the end.
-5. Simple language: Hinglish, short sentences, explain every hard word on the spot.
+1. Suspense hook (first 4 to 8 seconds): a question with a shocking contrast whose answer comes later in the video. Example: "Dono ne investing shuru ki. Ek ke paas aaj ₹3 crore hain, doosre ke paas sirf ₹1 crore. Kyun?"
+2. Short introduction (5 to 10 seconds): what the viewer will learn and why it matters, so they feel "ye video mujhe kuch samjhayega".
+3. Explain the topic first, clearly and simply.
+4. Then a detailed worked example with characters that proves the idea step by step, and answers the hook.
+5. Every line must raise interest: new questions and twists throughout, so the viewer watches to the end.
+6. Simple language: Hinglish, short sentences, explain every hard word on the spot.
+
+## Pacing (correction after video 1)
+- No long pauses. Do not insert silent gaps between sections; keep the voice continuous with only natural breaths.
+- Never hold a static frame: something on screen should move or appear at every line.
+- Reach the 8:30+ length with more useful content and examples, never with silence.
+
+## Sound (correction after video 1)
+- No background music in any video. Voice only, with at most a few very soft sound effects on key number reveals.
+
+## Visual quality checks (correction after video 1)
+- Use characters properly: they act in the scene (talking, pointing, reacting), not only standing.
+- Nothing may overlap or cross anything else: no text over faces, no boxes over bars, no labels on captions, no element crossing a character.
+- Before rendering, look at a contact sheet of every scene and fix every small mistake (overlaps, cut-off text, empty frames, wrong numbers).
 
 ## Every video unique
 - A different hook, story, examples and visuals each time. Never reuse a template.
@@ -42,6 +56,10 @@ Avoid: stock tips, crypto trading, daily market news.
 - Attractive and full of curiosity: 3 to 4 big bold words, one focus (a number, a face or an object), strong contrast.
 - A hook that differs from the title and does not give away the answer.
 - Consistent channel style (navy, gold, cream palette, same fonts and layout feel).
+
+## Choosing the topic
+- Claude chooses each topic itself from the 8 categories, after researching what people are searching and asking right now in India, and what is in season (tax topics January to March).
+- Never repeat a topic already in TOPICS_DONE.md. Add every finished video there.
 
 ## Research before every video
 - Check every fact, number and rule against current sources (tax slabs, interest rates, RBI and SEBI rules).
