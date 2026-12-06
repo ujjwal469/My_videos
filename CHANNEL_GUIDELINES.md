@@ -37,6 +37,15 @@ Avoid: stock tips, crypto trading, daily market news.
 - Never hold a static frame: something on screen should move or appear at every line.
 - Reach the 8:30+ length with more useful content and examples, never with silence.
 
+## Mistakes from video 1: check each one before every render
+- [ ] Silent gaps between sections (video 1 had 1.6 s gaps): there must be none.
+- [ ] Frames frozen for 1.5 to 3 seconds: every line must bring new movement on screen.
+- [ ] Background music: must be removed.
+- [ ] Hook too slow: the suspense question must land within 8 seconds.
+- [ ] Characters only standing still: they must act in the scene.
+- [ ] A box drawn over the bars it explains, text touching the captions, labels too close to the caption line: no overlaps anywhere.
+- [ ] Scenes that sit empty while waiting for their first element: fill the screen from the first frame of each scene.
+
 ## Sound (correction after video 1)
 - No background music in any video. Voice only, with at most a few very soft sound effects on key number reveals.
 
