@@ -79,6 +79,16 @@ def draw_stick(c, x, y, s, who, pose="stand", expr="smile", f=0, talk=False, fli
     elif expr == "smile": c.arc(hx + gx, hy + 4 * s, 14 * s, 10 * s, 20, 160, INK, 4 * s, 0)
     elif expr in ("sad", "worried"): c.arc(hx + gx, hy + 18 * s, 13 * s, 8 * s, 200, 340, INK, 4 * s, 0)
     elif expr == "shock": c.ell(hx + gx, hy + 14 * s, 7 * s, 9 * s, INK, None, 0, 0)
+    elif expr == "confused":
+        c.line([(hx + gx - 10 * s, hy + 14 * s), (hx + gx, hy + 10 * s), (hx + gx + 10 * s, hy + 15 * s)], INK, 4 * s, 0)
+        c.line([(hx + ex - 6 * s, hy - 20 * s), (hx + ex + 6 * s, hy - 16 * s)], INK, 3 * s, 0)   # one raised brow
+        q = 0.5 + 0.5 * math.sin(f * 0.25)                                                       # bobbing question mark
+        c.arc(hx + 52 * s, hy - 62 * s - 4 * q * s, 12 * s, 12 * s, 180, 400, INK, 4 * s, 0)
+        c.line([(hx + 54 * s, hy - 50 * s - 4 * q * s), (hx + 52 * s, hy - 40 * s - 4 * q * s)], INK, 4 * s, 0)
+        c.ell(hx + 52 * s, hy - 30 * s - 4 * q * s, 3 * s, 3 * s, INK, None, 0, 0)
+    elif expr == "happy":
+        c.arc(hx + gx, hy + 2 * s, 17 * s, 14 * s, 0, 180, INK, 5 * s, 0)
+        for d in (-1, 1): c.arc(hx + d * ex + gx, hy - 4 * s, 6 * s, 5 * s, 200, 340, INK, 3 * s, 0)
     else: c.line([(hx + gx - 10 * s, hy + 12 * s), (hx + gx + 10 * s, hy + 12 * s)], INK, 4 * s, 0)
     acc = ch["acc"]
     if acc == "cap":

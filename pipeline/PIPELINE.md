@@ -14,7 +14,7 @@ Read CHANNEL_GUIDELINES.md first. It overrides anything here.
 6. Visuals: the money-explainer-reels skill engine (folk2d) plus pipeline/cast.py. pipeline/story.py is the
    example from video 1: reuse the helpers, write new scenes per topic. Captions centred in the lower third.
    Make a contact sheet (sheet.py) of every scene and fix every overlap before rendering.
-7. Sound: NO music. Mix voice only, or voice plus a few very soft effects.
+7. Sound: NO music. Voice untouched (no trimming, no speed change), normalised with ffmpeg loudnorm to about -14 LUFS, 48 kHz AAC 192k. At most a few very soft effects.
 8. Render: render_chunks.py (resumable; about 1.5 hours for 8.5 minutes on 2 cores). Then mux with ffmpeg.
 9. Thumbnail: thumb.py style, 1280x720, curiosity hook different from the title.
 10. Upload: push videos/<date>-<slug>/{video.mp4,thumbnail.png,youtube_meta.json,script.txt} to this repo,
@@ -26,4 +26,6 @@ Read CHANNEL_GUIDELINES.md first. It overrides anything here.
 
 Characters: stickman cast (pipeline/stickman/stick.py): Rahul blue cap, Aman gold collar, Priya pink bun, Dadaji teal specs.
 Every character action is keyed to the exact spoken word: ElevenLabs returns word timestamps in creative_get_flow_run_status
-("words"); use them (see pipeline/stickman/tighten.py and short_story_example.py). Shorten silences longer than ~0.25 s.
+("words"); use them (see pipeline/stickman/tighten.py and short_story_example.py). Do NOT cut or shorten silences inside the voice (it made the words stutter in the test Short). Keep the voice exactly as generated.
+
+Pace: the script must be calm and clear. Write short sentences with commas and full stops so the voice breathes. Target about 2.2 to 2.4 spoken words per second; if a generated part runs faster than 2.6 words per second, rewrite it with more full stops and generate again.

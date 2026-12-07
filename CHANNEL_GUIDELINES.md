@@ -59,6 +59,17 @@ Avoid: stock tips, crypto trading, daily market news.
 - Every action is synced to the script word by word: a character does a thing exactly when it is spoken, never before or after, never outside the script.
 - The introduction is given by a character on screen (for example Rahul: "Main Rahul. Aaj samjho…"), with something creative moving behind them.
 - The script must be interesting enough that viewers want to watch again; keep suspense going through the video.
+- Reactions follow the script: profit or good news = happy, loss or bad news = sad, a question = confused, a shock number = shocked.
+- In every scene the viewer should be able to imagine themselves in it: speak to them ("Socho, aap…", "Aapke saath bhi…") and use everyday situations they live.
+
+## Voice and pace (correction after the test Short)
+- Calm, clear, unhurried narration. The topic is explained aaram se, never jaldi jaldi, so the viewer always knows what is happening.
+- Never cut, speed up or trim the voice; that made words stutter. Keep the generated voice natural, with its natural breaths.
+- "No pauses" means no artificial silent gaps and no frozen screen, not a rushed voice.
+- Clean sound: voice only, loudness normalised, no music.
+
+## Format focus
+- Long videos only for now. Shorts are paused until the owner says otherwise.
 
 ## Every video unique
 - A different hook, story, examples and visuals each time. Never reuse a template.
