@@ -32,6 +32,12 @@ Avoid: stock tips, crypto trading, daily market news.
 5. Every line must raise interest: new questions and twists throughout, so the viewer watches to the end.
 6. Simple language: Hinglish, short sentences, explain every hard word on the spot.
 
+## Visual rhythm (2D only)
+- Best possible 2D, no 3D. The viewer should feel excited to keep watching.
+- The scene or main visual changes every 2 to 3 seconds (new shot, new graphic, camera push, split screen, zoom on a number).
+- Every new element enters in its own way (slide, pop, wipe, draw-on, drop, flip, count-up, stamp), never the same entrance twice in a row.
+- Voice: friendly, warm, sounds like someone explaining to a friend.
+
 ## Pacing (correction after video 1)
 - No long pauses. Do not insert silent gaps between sections; keep the voice continuous with only natural breaths.
 - Never hold a static frame: something on screen should move or appear at every line.
