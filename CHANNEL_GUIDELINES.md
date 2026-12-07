@@ -26,7 +26,7 @@ Avoid: stock tips, crypto trading, daily market news.
 
 ## Video structure
 1. Suspense hook (first 4 to 8 seconds): a question with a shocking contrast whose answer comes later in the video. Example: "Dono ne investing shuru ki. Ek ke paas aaj ₹3 crore hain, doosre ke paas sirf ₹1 crore. Kyun?"
-2. Short introduction (5 to 10 seconds): what the viewer will learn and why it matters, so they feel "ye video mujhe kuch samjhayega".
+2. Short introduction (5 to 10 seconds) by a character, always including the channel name, for example: "Main Rahul, aur aap dekh rahe hain Money Simply Told. Aaj samjhenge…". Say what the viewer will learn and why it matters, so they feel "ye video mujhe kuch samjhayega". Show the channel name or logo on screen during the intro. Then go straight into the example.
 3. Explain the topic first, clearly and simply.
 4. Then a detailed worked example with characters that proves the idea step by step, and answers the hook.
 5. Every line must raise interest: new questions and twists throughout, so the viewer watches to the end.
