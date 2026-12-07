@@ -54,6 +54,12 @@ Avoid: stock tips, crypto trading, daily market news.
 - Nothing may overlap or cross anything else: no text over faces, no boxes over bars, no labels on captions, no element crossing a character.
 - Before rendering, look at a contact sheet of every scene and fix every small mistake (overlaps, cut-off text, empty frames, wrong numbers).
 
+## Characters (stickman, from 8 Dec 2026)
+- Stickman cast, same look in every video: Rahul (blue cap), Aman (gold collar), Priya (pink bun), Dadaji (teal specs).
+- Every action is synced to the script word by word: a character does a thing exactly when it is spoken, never before or after, never outside the script.
+- The introduction is given by a character on screen (for example Rahul: "Main Rahul. Aaj samjho…"), with something creative moving behind them.
+- The script must be interesting enough that viewers want to watch again; keep suspense going through the video.
+
 ## Every video unique
 - A different hook, story, examples and visuals each time. Never reuse a template.
 
