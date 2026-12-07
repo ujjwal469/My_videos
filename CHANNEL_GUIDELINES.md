@@ -83,9 +83,27 @@ Avoid: stock tips, crypto trading, daily market news.
 - A hook that differs from the title and does not give away the answer.
 - Consistent channel style (navy, gold, cream palette, same fonts and layout feel).
 
-## Choosing the topic
-- Claude chooses each topic itself from the 8 categories, after researching what people are searching and asking right now in India, and what is in season (tax topics January to March).
+## Choosing the topic (fresh research every time)
+- Claude chooses each topic itself from the 8 categories. Every run does new research; never pick from memory.
+- Research these, each time:
+  1. Demand: what Indians are searching and asking about money right now (news of the week, Google search results and "People also ask", finance forums, seasonal events like bills after festivals, tax deadlines, Budget, RBI policy, new rules).
+  2. Reach on YouTube: search the topic on the web for recent Hindi/Hinglish YouTube videos and see how many views they got and how old they are. Many views on recent videos = proven demand.
+  3. Competition gap: if the top videos are old, confusing, English-only or very long-winded, we can do better. That is potential.
+  4. Our own data: once the channel has views, check our YouTube analytics (Windsor.ai or Metricool connectors) for which topics and titles got the best views, watch time and click-through, and lean towards what works.
+  5. Money value: prefer high-RPM subjects (investing, credit, tax, insurance, loans) and evergreen topics that keep getting searched for years.
+- Score 3 to 5 candidate topics on demand, reach, competition gap, seasonality and RPM (1 to 5 each), pick the highest, and record the table and the reason in TOPIC_RESEARCH.md (newest first).
+- If NEXT_TOPIC.md exists it was already researched; still score it, and use it unless another topic scores clearly higher.
 - Never repeat a topic already in TOPICS_DONE.md. Add every finished video there.
+
+## SEO for every video
+- Main keyword: the exact phrase people type (for example "credit card minimum due"), found during research.
+- Title: main keyword in the first 50 characters, a curiosity hook after it, under 70 characters if possible, Hinglish with English money terms. Title and thumbnail text must say different things and work together.
+- Description: first 2 lines contain the main keyword and the promise of the video (these show in search). Then chapters with timestamps, assumptions, sources, disclaimer, 3 hashtags.
+- Tags: main keyword, 5 to 10 related phrases people actually search (Hindi, Hinglish and English spellings), channel name.
+- Chapters named with searchable phrases, not vague words.
+- The main keyword is spoken in the first 30 seconds and shown on screen.
+- Save an .srt caption file in the video folder so captions can be uploaded to YouTube (searchable text).
+- Thumbnail: big readable 3 to 4 words, one face/character with a strong emotion, one number, high contrast, readable at phone size.
 
 ## Research before every video
 - Check every fact, number and rule against current sources (tax slabs, interest rates, RBI and SEBI rules).
