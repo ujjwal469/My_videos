@@ -42,3 +42,12 @@ Caption: keyword question first, short story, share line, assumptions, "Sirf jaa
 
 ## Analysis every 10 days (Day 10, 20, 30, 40, 50)
 Reach, shares and saves per 100 views, watch time, follows by Reel. Small changes each time; big ones only if 2-3 Reels agree. Then 7 of 10 like the winners, 2 variations, 1 new. Save in reels/ANALYSIS.md.
+
+## SEO for every Reel
+Research the exact phrase people type (Hinglish, Hindi, English). Put it in the caption's first line, speak it and show it on screen early, and use it in one of the 5 hashtags.
+
+## Weekly report (every Sunday, after that day's Reel)
+Send the owner a short Hinglish report: Reels posted, best and weakest Reel and why, reach, shares, saves, followers gained, credits left, and one change for next week. Use only real Metricool numbers; if a number is missing, say so. Append it to reels/REPORT.md and push.
+
+## If something fails
+Fix and retry what costs nothing (render, push, upload). Never regenerate paid voice without the owner's OK. If the Reel cannot be ready by 7:15 PM, tell the owner plainly.
