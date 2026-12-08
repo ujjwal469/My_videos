@@ -18,7 +18,7 @@ Read CHANNEL_GUIDELINES.md first. It overrides anything here.
 8. Render: render_chunks.py (resumable; about 1.5 hours for 8.5 minutes on 2 cores). Then mux with ffmpeg.
 9. Thumbnail: thumb.py style, 1280x720, curiosity hook different from the title.
 10. Upload: push videos/<date>-<slug>/{video.mp4,thumbnail.png,youtube_meta.json,script.txt} to this repo,
-    then Metricool createScheduledPost, blogId 8617323, network youtube, type video, privacy private,
+    then Metricool createScheduledPost, blogId 8617323, network youtube, type video, privacy public (owner, 8 Dec 2026: upload directly as public),
     category EDUCATION, madeForKids false, isAiGeneratedContent true,
     media https://raw.githubusercontent.com/ujjwal469/My_videos/main/videos/<folder>/video.mp4
     videoThumbnailUrl .../thumbnail.png, time 14:30 Asia/Calcutta on the upload day.

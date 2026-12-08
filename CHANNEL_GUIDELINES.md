@@ -7,6 +7,7 @@ Every video for the channel Money Simply Told (@MoneySimplyTold-MST) must follow
 - Format: long videos, 8:30 to 10 minutes, 16:9
 - Schedule: 3 videos a week, Monday, Wednesday and Friday, uploaded at 2:30 PM IST
 - Upload: video file pushed to this repo, public raw link given to Metricool (brand id 8617323), Metricool posts to YouTube
+- Privacy: videos upload directly as public (owner, 8 Dec 2026)
 - Voice: AI voice (ElevenLabs) for the first videos
 
 ## Audience
