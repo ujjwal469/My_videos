@@ -20,7 +20,7 @@ POSES = {
     "pointdown": dict(L=(20, 10), R=(50, 20)),
     "cheer": dict(L=(150, 165), R=(150, 165)),
     "shrug": dict(L=(70, 140), R=(70, 140)),
-    "headhold": dict(L=(150, 200), R=(150, 200)),
+    "headhold": dict(L=(112, 202), R=(112, 202)),
     "think": dict(L=(20, 10), R=(60, 160)),
     "hold": dict(L=(40, 90), R=(40, 90)),
     "pay": dict(L=(20, 10), R=(80, 80)),
@@ -72,7 +72,7 @@ def draw_stick(c, x, y, s, who, pose="stand", expr="smile", f=0, talk=False, fli
         else: c.ell(hx + d * ex + gx, hy - 6 * s, 4 * s, (7 if expr == "shock" else 5) * s, INK, None, 0, 0)
     if expr in ("angry", "worried"):
         for d in (-1, 1):
-            t = 1 if expr == "angry" else -1
+            t = -1 if expr == "angry" else 1
             c.line([(hx + d * ex - 6 * s, hy - 16 * s - d * t * 3 * s), (hx + d * ex + 6 * s, hy - 16 * s + d * t * 3 * s)], INK, 3 * s, 0)
     mo = (0.5 + 0.5 * math.sin(f * 0.9)) if talk else 0
     if talk and mo > 0.15: c.ell(hx + gx, hy + 13 * s, 8 * s, (3 + 6 * mo) * s, INK, None, 0, 0)

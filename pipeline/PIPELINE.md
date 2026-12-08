@@ -29,3 +29,5 @@ Every character action is keyed to the exact spoken word: ElevenLabs returns wor
 ("words"); use them (see pipeline/stickman/tighten.py and short_story_example.py). Do NOT cut or shorten silences inside the voice (it made the words stutter in the test Short). Keep the voice exactly as generated.
 
 Pace: the script must be calm and clear. Write short sentences with commas and full stops so the voice breathes. Target about 2.2 to 2.4 spoken words per second; if a generated part runs faster than 2.6 words per second, rewrite it with more full stops and generate again.
+
+Faster long-video engine (from 9 Dec 2026): pipeline/long_example (eng.py props and text, story.py scenes, test.py contact sheets). About 12 minutes to render. GitHub refuses files over 100 MB, so re-encode the final mp4 at crf 24. Word timings for long voice parts: creative_transcribe_audio on the speech node (0 credits), then words_download_url.
