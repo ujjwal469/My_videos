@@ -1,0 +1,44 @@
+# Instagram Reels guide (@moneysimplytold)
+Owner's rules for the daily Reel. For Reels these win over CHANNEL_GUIDELINES.md where they differ.
+Topics, education-only, no promotion and fact rules of CHANNEL_GUIDELINES.md still apply.
+
+## Topic gate (all five must be yes, else pick another)
+1. Are people living or searching this now? (web research, cite it)
+2. Will the viewer learn something new?
+3. Can the viewer see themselves in it?
+4. Can they do something after watching?
+5. Is our angle unique?
+A different topic every day, checked against REELS_DONE.md. Numbers from official sources (RBI, SEBI, Income Tax, EPFO, bank pages). All sums in Python. Keep the promise made in the previous Reel's end card.
+
+## Script (50 to 55 seconds, simple Hinglish, speak to "tum")
+1. Suspense question, 0-6 s.
+2. "Welcome to day N of fifty days, Money Simply Told." about 3 s.
+3. Everyday example. EVERY scene ends on an open question; the real answer comes in the last 10 seconds.
+4. Last line: a share task tied to the topic ("ye us dost ko bhejo jo ..."), one friend only, kind, funny, wording changes daily. On screen, small: "Follow • Day N+1: <next question>".
+Write about 115 to 122 words so the natural voice is already 50-55 s. NEVER cut, speed up or trim the voice (owner: it makes words stutter).
+No word that sounds like another when heard (owner heard "dil" as "bill").
+
+## Voice
+ElevenLabs voice 1Bb2eR8H6Jao7nDcKFPc, eleven_multilingual_v2, generations_count 1, Devanagari with English money words in English. About 700-800 credits. Word times: creative_transcribe_audio, then words_download_url. Never retry a generation.
+
+## Look
+2D stickman, 9:16, 1080x1920. Thick ink lines with a white sticker edge, flat bold backgrounds, hero in red cap ("tum"). New creative idea, props and monsters each day: never reuse the ghosts as a template. New visual every 2-3 s (a key number may hold 3-4 s). Characters and captions act exactly on the spoken word. Captions Roman Hinglish, centred around y=1440, spoken word in yellow. Keep text out of the bottom 400 px, the top 220 px and the right 120 px. A curiosity meter or clue counter on top if it fits. Assumptions shown small on screen.
+
+## Sound
+Voice clear; effects soft and only at important moments (about 12 dB under the voice). No music. loudnorm -15 LUFS.
+
+## Engine (reels/engine, Day 1 source)
+Copy to a work folder with work/ and out/. prep.py (captions and word timing; remove its silence cutting), story.py (rig man(), ghost(), props, shots list SH), audio.py, sheet.py (contact sheet), render.py (video only, about 1 minute), then mux with ffmpeg -nostdin. cover.py makes the thumbnail. Needs pip pycairo and the Poppins font. cairo fails on scale 0, so never scale by 0.
+
+## Recheck before posting
+Contact sheet of every shot: no overlap, no cut text, spelling, sums, captions match the voice, 50-55 s, audio present, no black or frozen frames. Fix, then render.
+
+## Thumbnail
+1080x1920 jpg, everything important between y=260 and y=1660. DAY N badge, 2-3 huge words, one emotion, one shocking number. New background colour each day.
+
+## Post
+Push reels/dayNN/{video.mp4,thumbnail.jpg,caption.txt} to main, check the raw link returns 200, then Metricool createScheduledPost, blogId 8617323, network instagram, type REEL, isAiGenerated true, autoPublish true, 19:30 Asia/Calcutta, media https://raw.githubusercontent.com/ujjwal469/My_videos/main/reels/dayNN/video.mp4 and videoThumbnailUrl. Before that, getScheduledPosts: never post twice for a day.
+Caption: keyword question first, short story, share line, assumptions, "Sirf jaankari ke liye, financial advice nahi.", Source line, exactly 5 hashtags.
+
+## Analysis every 10 days (Day 10, 20, 30, 40, 50)
+Reach, shares and saves per 100 views, watch time, follows by Reel. Small changes each time; big ones only if 2-3 Reels agree. Then 7 of 10 like the winners, 2 variations, 1 new. Save in reels/ANALYSIS.md.
