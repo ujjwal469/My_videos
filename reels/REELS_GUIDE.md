@@ -51,3 +51,13 @@ Send the owner a short Hinglish report: Reels posted, best and weakest Reel and 
 
 ## If something fails
 Fix and retry what costs nothing (render, push, upload). Never regenerate paid voice without the owner's OK. If the Reel cannot be ready by 7:15 PM, tell the owner plainly.
+
+## Never repeat (owner, 8 Dec 2026)
+Every topic AND every script must be unique. Before writing, read REELS_DONE.md and every reels/dayNN/script.txt. Reject the idea if the topic, the main lesson, the hook line, the story device (for example "3 monsters"), the setting or the share line has been used. Save script.txt in each day's folder. A winning topic may lead to a new question in the same category, never the same lesson again.
+
+## Best of three
+Write 3 hooks and 3 thumbnail texts, score each on curiosity, clarity in 2 seconds and honesty, and use the best. Caption: searchable first line, one emotion, one share reason. No false promise, no clickbait the video does not answer.
+
+## 10-day channel review: Claude may change direction
+Compare all Reels on views, reach, engagement, shares, saves, watch time and follows, by category, hook type, story style, length and posting time. Judge a Reel only once it is 48 hours old. Claude may then change topics, hooks, style or posting time by itself, inside personal finance and the education-only rules, and tells the owner what changed and why, with the numbers. Leaving finance or changing the format of the series needs the owner's yes.
+In the same review check the profile: if a better bio, name or highlight would help, write it ready to paste (Instagram's bio cannot be changed from here, so the owner pastes it).
