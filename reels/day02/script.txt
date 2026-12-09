@@ -1,0 +1,36 @@
+Roz ke ₹50...
+30 saal mein ₹18 lakh?
+Par 10 saal ki der,
+aur aadhe se zyada gayab!
+Welcome to Day 2 of 90 days
+Money Simply Told
+25 ki umar,
+roz ke ₹50 chai-samose mein
+Wahi ₹50 PPF mein daalo to?
+Saal ke ₹18,000
+7.1% byaaj,
+aur byaaj par bhi byaaj
+10 saal baad?
+₹2,68,000
+Bas?
+Dost Kabir hansa,
+"Main to 35 se shuru karunga"
+Kya Kabir sahi hai?
+55 par dekho
+Tumhare ₹18.5 lakh!
+Kabir ke sirf ₹8 lakh
+Kabir ne sirf ₹1,80,000 kam daale,
+phir ₹10 lakh se zyada kam kyun?
+Kyunki aakhri 10 saal ka byaaj,
+₹8.75 lakh,
+pehle 20 saal ka lagbhag DOUBLE!
+Paisa nahi, waqt kamaata hai
+Ye us dost ko bhejo
+jo kehta hai "kal se"
+Uska kal, aaj hai!
+
+[Voice: ElevenLabs Ashish, eleven_multilingual_v2, 44.4 s natural; short pauses added after questions (no cut, no speed change) + 1.4 s end card = 52.0 s]
+[Sums (Python): ₹18,000 at the start of every year, 7.1% yearly compounding.
+ 10 yr: ₹2,67,615 | 20 yr: ₹7,98,995 | 30 yr: ₹18,54,109
+ Tum (25-55, 30 yr) jama ₹5,40,000 -> ₹18,54,109; Kabir (35-55, 20 yr) jama ₹3,60,000 -> ₹7,98,995; fark ₹10,55,114
+ Byaaj pehle 20 saal ₹4,38,995; aakhri 10 saal ₹8,75,115 (1.99x)]
