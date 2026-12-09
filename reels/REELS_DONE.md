@@ -1,5 +1,5 @@
 # Instagram Reels already made (never repeat a topic)
-50-day challenge: Day 1 = 2026-12-08, Day 50 = 2027-01-26. One Reel a day, 7:30 PM IST (Day 1 was 5 PM).
+90-day challenge (extended from 50 by the owner on 9 Dec 2026): Day 1 = 2026-12-08, Day 90 = 2027-03-07. One Reel a day, 7:30 PM IST (Day 1 was 5 PM).
 
 | Day | Date | Topic and twist | Hook device | Cover colour |
 |---|---|---|---|---|

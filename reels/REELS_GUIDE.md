@@ -12,7 +12,7 @@ A different topic every day, checked against REELS_DONE.md. Numbers from officia
 
 ## Script (50 to 55 seconds, simple Hinglish, speak to "tum")
 1. Suspense question, 0-6 s.
-2. "Welcome to day N of fifty days, Money Simply Told." about 3 s.
+2. "Welcome to day N of ninety days, Money Simply Told." about 3 s.
 3. Everyday example. EVERY scene ends on an open question; the real answer comes in the last 10 seconds.
 4. Last line: a share task tied to the topic ("ye us dost ko bhejo jo ..."), one friend only, kind, funny, wording changes daily. On screen, small: "Follow • Day N+1: <next question>".
 Write about 115 to 122 words so the natural voice is already 50-55 s. NEVER cut, speed up or trim the voice (owner: it makes words stutter).
@@ -40,7 +40,7 @@ Contact sheet of every shot: no overlap, no cut text, spelling, sums, captions m
 Push reels/dayNN/{video.mp4,thumbnail.jpg,caption.txt} to main, check the raw link returns 200, then Metricool createScheduledPost, blogId 8617323, network instagram, type REEL, isAiGenerated true, autoPublish true, 19:30 Asia/Calcutta, media https://raw.githubusercontent.com/ujjwal469/My_videos/main/reels/dayNN/video.mp4 and videoThumbnailUrl. Before that, getScheduledPosts: never post twice for a day.
 Caption: keyword question first, short story, share line, assumptions, "Sirf jaankari ke liye, financial advice nahi.", Source line, exactly 5 hashtags.
 
-## Analysis every 10 days (Day 10, 20, 30, 40, 50)
+## Analysis every 10 days (Day 10, 20, 30 ... 90)
 Reach, shares and saves per 100 views, watch time, follows by Reel. Small changes each time; big ones only if 2-3 Reels agree. Then 7 of 10 like the winners, 2 variations, 1 new. Save in reels/ANALYSIS.md.
 
 ## SEO for every Reel
@@ -69,5 +69,24 @@ From Day 2 (9 Dec 2026) every Reel is also posted to the YouTube channel Money S
 - Title: the researched keyword first, then the hook, under 70 characters if possible, ending with #Shorts.
 - Description (the post text): keyword and promise in the first line, 2-3 line summary, assumptions, "Sirf jaankari ke liye, financial advice nahi.", Source line, 3 hashtags including #MoneySimplyTold.
 - Tags: 8 to 10 phrases people actually search (Hinglish, Hindi, English) plus "Money Simply Told".
-- No custom thumbnail on YouTube (videoThumbnailUrl left out): on the 7 Dec Short it kept the upload stuck in "publishing" for over half an hour.
+- Custom thumbnail on YouTube too (owner, 9 Dec): videoThumbnailUrl = the day's thumbnail.jpg raw link. Uploads with a thumbnail can sit in "publishing" for 30+ minutes (7 Dec Short): wait, never re-post. YouTube shows a custom Shorts thumbnail only on a verified channel.
 - Save youtube.txt (title, description, tags) in the day's folder. Before scheduling, check getScheduledPosts so the YouTube Short is never posted twice for a day.
+
+## 90-day challenge (owner, 9 Dec 2026)
+The challenge is 90 days: Day 1 = 2026-12-08, Day 90 = 2027-03-07. Every Reel also goes to YouTube as a Short with its own SEO title, description, tags and the thumbnail.
+
+## Topic of the day = what people search most (owner, 9 Dec 2026)
+Every day, research what Indians are searching and what is trending in money right now (news of the day, Google results and "People also ask", rising questions, seasonal events), and make the Reel on the most searched topic that is not done yet. Record the evidence in a line in REELS_DONE.md.
+
+## Hook in the first second (owner, 9 Dec 2026)
+The very first second must already be the suspense: a shocking number, a question or a surprising picture, no slow start. Then keep curiosity alive in every scene (each scene opens a new small question) until the answer near the end.
+
+## Sunday report (owner, 9 Dec 2026) — replaces the old weekly report section
+Every Sunday, after that day's Reel, send the owner a Hinglish report from real Metricool data (Instagram and YouTube), and append it to reels/REPORT.md:
+1. Views, reach, likes, comments, saves, shares, followers gained, for the week and per Reel.
+2. Watch time: which Reel kept people longest (average watch time and retention %), and which the least.
+3. Where viewers swipe: skip rate in the first 3 seconds per Reel, and the average point where people leave (average watch time vs length); name the scene at that moment.
+4. What people search: the top money questions and keywords found that week.
+5. What is trending: topics rising now, and the next week's topic plan from them.
+6. Credits left and one or two changes for next week.
+If a number is not available from Metricool, say so; never guess it.
