@@ -19,7 +19,7 @@ Write about 115 to 122 words so the natural voice is already 50-55 s. NEVER cut,
 No word that sounds like another when heard (owner heard "dil" as "bill").
 
 ## Voice
-ElevenLabs voice 1Bb2eR8H6Jao7nDcKFPc, eleven_multilingual_v2, generations_count 1, Devanagari with English money words in English. About 700-800 credits. Word times: creative_transcribe_audio, then words_download_url. Never retry a generation.
+ElevenLabs voice "Ashish" xXkBR6e4rJbGFb4Y0JLx (owner chose it on 9 Dec 2026: bold, comfortable, relatable; use it for every Reel, Short and long video), eleven_multilingual_v2, generations_count 1, Devanagari with English money words in English. About 700-800 credits. Word times: creative_transcribe_audio, then words_download_url. Never retry a generation.
 
 ## Look
 2D stickman, 9:16, 1080x1920. Thick ink lines with a white sticker edge, flat bold backgrounds, hero in red cap ("tum"). New creative idea, props and monsters each day: never reuse the ghosts as a template. New visual every 2-3 s (a key number may hold 3-4 s). Characters and captions act exactly on the spoken word. Captions Roman Hinglish, centred around y=1440, spoken word in yellow. Keep text out of the bottom 400 px, the top 220 px and the right 120 px. A curiosity meter or clue counter on top if it fits. Assumptions shown small on screen.

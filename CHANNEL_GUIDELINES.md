@@ -125,3 +125,6 @@ Avoid: stock tips, crypto trading, daily market news.
 - Never put down any brand, company or person.
 - Never say "buy this" or "sell this". Only explain how things work.
 - Every description includes: "Ye video sirf jaankari ke liye hai, financial advice nahi."
+
+## Channel voice (owner, 9 Dec 2026)
+- ElevenLabs voice "Ashish" (id xXkBR6e4rJbGFb4Y0JLx) for every Reel, Short and long video: bold, comfortable to listen to, relatable.

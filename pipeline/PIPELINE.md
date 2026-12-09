@@ -7,7 +7,7 @@ Read CHANNEL_GUIDELINES.md first. It overrides anything here.
 3. Script: Roman Hinglish captions file (one line per thought) plus a matching Devanagari voice file
    (same number of lines, English money words kept in English, numbers written as Hindi words).
    About 1,350 to 1,500 words so the voice alone runs 8:30+ with no pauses.
-4. Voice: ElevenLabs, voice "Ravnoor" id 1Bb2eR8H6Jao7nDcKFPc, model eleven_multilingual_v2, generations_count 1.
+4. Voice: ElevenLabs, voice "Ashish" id xXkBR6e4rJbGFb4Y0JLx (owner chose it on 9 Dec 2026), model eleven_multilingual_v2, generations_count 1.
    Max 5,000 characters per call, so split into parts at a line boundary. Check credits first (account_get_usage).
    Download each part from the content url returned by creative_get_flow_run_status (curl works).
 5. Timing: align.py (duration-matching DP on silencedetect segments) then build_vo.py (GAP must stay 0).
