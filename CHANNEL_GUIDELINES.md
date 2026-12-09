@@ -128,3 +128,7 @@ Avoid: stock tips, crypto trading, daily market news.
 
 ## Channel voice (owner, 9 Dec 2026)
 - ElevenLabs voice "Ashish" (id xXkBR6e4rJbGFb4Y0JLx) for every Reel, Short and long video: bold, comfortable to listen to, relatable.
+
+## Thumbnail / cover on every upload (owner, 9 Dec 2026)
+- Every video posted to YouTube (long video or Short) and Instagram (Reel) goes up with its own designed thumbnail/cover: set videoThumbnailUrl in every Metricool post. Never post without one.
+- The thumbnail follows the thumbnail rules: big readable 3-4 words, one character with a strong emotion, one number, high contrast, readable on a phone, channel colours.
