@@ -61,3 +61,13 @@ Write 3 hooks and 3 thumbnail texts, score each on curiosity, clarity in 2 secon
 ## 10-day channel review: Claude may change direction
 Compare all Reels on views, reach, engagement, shares, saves, watch time and follows, by category, hook type, story style, length and posting time. Judge a Reel only once it is 48 hours old. Claude may then change topics, hooks, style or posting time by itself, inside personal finance and the education-only rules, and tells the owner what changed and why, with the numbers. Leaving finance or changing the format of the series needs the owner's yes.
 In the same review check the profile: if a better bio, name or highlight would help, write it ready to paste (Instagram's bio cannot be changed from here, so the owner pastes it).
+
+## Same Reel on YouTube Shorts (owner, 9 Dec 2026)
+From Day 2 (9 Dec 2026) every Reel is also posted to the YouTube channel Money Simply Told as a Short, the same video file.
+- A separate Metricool post (createScheduledPost, blogId 8617323, network youtube), same time as the Reel (19:30 Asia/Calcutta), autoPublish true.
+- youtubeData: type "short", privacy "public", category EDUCATION, madeForKids false, isAiGeneratedContent true, notifySubscribers left out.
+- Title: the researched keyword first, then the hook, under 70 characters if possible, ending with #Shorts.
+- Description (the post text): keyword and promise in the first line, 2-3 line summary, assumptions, "Sirf jaankari ke liye, financial advice nahi.", Source line, 3 hashtags including #MoneySimplyTold.
+- Tags: 8 to 10 phrases people actually search (Hinglish, Hindi, English) plus "Money Simply Told".
+- No custom thumbnail on YouTube (videoThumbnailUrl left out): on the 7 Dec Short it kept the upload stuck in "publishing" for over half an hour.
+- Save youtube.txt (title, description, tags) in the day's folder. Before scheduling, check getScheduledPosts so the YouTube Short is never posted twice for a day.
