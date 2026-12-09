@@ -40,7 +40,7 @@ Contact sheet of every shot: no overlap, no cut text, spelling, sums, captions m
 Push reels/dayNN/{video.mp4,thumbnail.jpg,caption.txt} to main, check the raw link returns 200, then Metricool createScheduledPost, blogId 8617323, network instagram, type REEL, isAiGenerated true, autoPublish true, 19:30 Asia/Calcutta, media https://raw.githubusercontent.com/ujjwal469/My_videos/main/reels/dayNN/video.mp4 and videoThumbnailUrl. Before that, getScheduledPosts: never post twice for a day.
 Caption: keyword question first, short story, share line, assumptions, "Sirf jaankari ke liye, financial advice nahi.", Source line, exactly 5 hashtags.
 
-## Analysis every 10 days (Day 10, 20, 30 ... 90)
+## Analysis every 10 days (stopped 9 Dec 2026: now done every Sunday, see "Sunday report")
 Reach, shares and saves per 100 views, watch time, follows by Reel. Small changes each time; big ones only if 2-3 Reels agree. Then 7 of 10 like the winners, 2 variations, 1 new. Save in reels/ANALYSIS.md.
 
 ## SEO for every Reel
@@ -58,7 +58,7 @@ Every topic AND every script must be unique. Before writing, read REELS_DONE.md 
 ## Best of three
 Write 3 hooks and 3 thumbnail texts, score each on curiosity, clarity in 2 seconds and honesty, and use the best. Caption: searchable first line, one emotion, one share reason. No false promise, no clickbait the video does not answer.
 
-## 10-day channel review: Claude may change direction
+## Channel review (now every Sunday, not every 10 days): Claude may change direction
 Compare all Reels on views, reach, engagement, shares, saves, watch time and follows, by category, hook type, story style, length and posting time. Judge a Reel only once it is 48 hours old. Claude may then change topics, hooks, style or posting time by itself, inside personal finance and the education-only rules, and tells the owner what changed and why, with the numbers. Leaving finance or changing the format of the series needs the owner's yes.
 In the same review check the profile: if a better bio, name or highlight would help, write it ready to paste (Instagram's bio cannot be changed from here, so the owner pastes it).
 
@@ -90,6 +90,8 @@ Every Sunday by 7 AM IST a separate scheduled task ("Money Simply Told Sunday re
 5. What is trending: topics rising now, and the next week's topic plan from them.
 6. Credits left and one or two changes for next week.
 If a number is not available from Metricool, say so; never guess it.
+7. Full analysis (owner, 9 Dec 2026: replaces the 10-day analysis): reach, shares and saves per 100 views, watch time, retention, 3-second hold and follows per Reel, for Instagram and YouTube; what the winners share (topic, hook, story, length, thumbnail). Small changes each week; big ones only if 2-3 Reels agree. Save it in reels/ANALYSIS.md.
+8. Changes for next week: write the next 7 topics in reels/WEEK_PLAN.md and add a dated "Changes from Sunday analysis" entry at the end of this guide (topic choice, hook, script, story, pace, visuals, thumbnail, caption/SEO). The daily Reel task must follow these from Monday.
 
 ## Self-check before every post (owner, 9 Dec 2026)
 Before scheduling, watch the whole video through the contact sheet and QA strip and answer honestly: is it interesting from the first second, does every scene make me want the next one, is every number right, does every caption match the voice, does nothing overlap? If any answer is no, fix and re-render before posting.
