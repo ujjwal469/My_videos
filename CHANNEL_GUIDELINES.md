@@ -132,3 +132,6 @@ Avoid: stock tips, crypto trading, daily market news.
 ## Thumbnail / cover on every upload (owner, 9 Dec 2026)
 - Every video posted to YouTube (long video or Short) and Instagram (Reel) goes up with its own designed thumbnail/cover: set videoThumbnailUrl in every Metricool post. Never post without one.
 - The thumbnail follows the thumbnail rules: big readable 3-4 words, one character with a strong emotion, one number, high contrast, readable on a phone, channel colours.
+
+## Focus for now (owner, 9 Dec 2026)
+Grow with Shorts/Reels only. The long-video task stays off until the owner says to start it again.
