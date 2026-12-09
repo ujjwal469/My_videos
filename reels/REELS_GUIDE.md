@@ -46,7 +46,7 @@ Reach, shares and saves per 100 views, watch time, follows by Reel. Small change
 ## SEO for every Reel
 Research the exact phrase people type (Hinglish, Hindi, English). Put it in the caption's first line, speak it and show it on screen early, and use it in one of the 5 hashtags.
 
-## Weekly report (every Sunday, after that day's Reel)
+## Weekly report (replaced: see "Sunday report" below)
 Send the owner a short Hinglish report: Reels posted, best and weakest Reel and why, reach, shares, saves, followers gained, credits left, and one change for next week. Use only real Metricool numbers; if a number is missing, say so. Append it to reels/REPORT.md and push.
 
 ## If something fails
@@ -82,7 +82,7 @@ Every day, research what Indians are searching and what is trending in money rig
 The very first second must already be the suspense: a shocking number, a question or a surprising picture, no slow start. Then keep curiosity alive in every scene (each scene opens a new small question) until the answer near the end.
 
 ## Sunday report (owner, 9 Dec 2026) — replaces the old weekly report section
-Every Sunday, after that day's Reel, send the owner a Hinglish report from real Metricool data (Instagram and YouTube), and append it to reels/REPORT.md:
+Every Sunday by 7 AM IST a separate scheduled task ("Money Simply Told Sunday report", 6:32 AM) sends the owner a Hinglish report; the daily Reel task does not send it. The report uses from real Metricool data (Instagram and YouTube), and append it to reels/REPORT.md:
 1. Views, reach, likes, comments, saves, shares, followers gained, for the week and per Reel.
 2. Watch time: which Reel kept people longest (average watch time and retention %), and which the least.
 3. Where viewers swipe: skip rate in the first 3 seconds per Reel, and the average point where people leave (average watch time vs length); name the scene at that moment.
@@ -90,3 +90,6 @@ Every Sunday, after that day's Reel, send the owner a Hinglish report from real 
 5. What is trending: topics rising now, and the next week's topic plan from them.
 6. Credits left and one or two changes for next week.
 If a number is not available from Metricool, say so; never guess it.
+
+## Self-check before every post (owner, 9 Dec 2026)
+Before scheduling, watch the whole video through the contact sheet and QA strip and answer honestly: is it interesting from the first second, does every scene make me want the next one, is every number right, does every caption match the voice, does nothing overlap? If any answer is no, fix and re-render before posting.
