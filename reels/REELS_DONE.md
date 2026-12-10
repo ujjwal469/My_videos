@@ -18,3 +18,4 @@ Sources: Income Tax Dept Updated Return tutorial (ITR-U cannot result in/increas
 Voice note: Ashish read 181 words in 63.5 s (about 2.85 words/s). Too long, so 4 whole sentences were left out at sentence breaks (no speed change, no word trimmed), final 53.5 s; re-transcription of the final audio came back clean. Future scripts for Ashish: about 145-150 spoken words for 50-55 s (the Day 2 note's 165-175 was too many).
 PROMISED in the Day 3 end card for Day 4: "Minimum due ka jaal?" (credit card minimum due).
 Credits after Day 3: 118,935 left (voice 915 + check transcription 294).
+Day 3 update (13:47 IST): owner replied "Nhi", so both posts were set to DRAFT (new Metricool ids 462027202 IG, 462027212 YT). Not posted unless the owner says so.
