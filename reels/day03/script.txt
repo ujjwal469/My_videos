@@ -1,47 +1,22 @@
-₹30,000 ka refund...
-31 December ko LOCK?
-Welcome to day 3 of 90 days,
-Money Simply Told
-Socho, tumhari salary ₹6 lakh,
-upar se freelance ke ₹3 lakh
-Client ne har payment se
-10% TDS kaat liya
-Total ₹30,000!
-Par new regime mein tumhara tax?
-ZERO!
-To ye ₹30,000 kiske?
-Tumhare!
-Par wapas tabhi milte hain,
-jab ITR file karo
-Aur tum?
-Last date nikal gayi...
-ITR bhool gaye!
-Ek raasta khula hai:
-belated ITR,
-31 December tak
-Par free nahi:
-late fee ₹5,000
-(on screen: Income ₹5 lakh tak: sirf ₹1,000)
-Phir bhi ₹25,000 wapas!
-Par agar 31 December
-bhi nikal gaya?
-Tab bachta hai ITR-U
-Aur twist ye hai...
-ITR-U se refund
-claim hi nahi hota!
-Tumhare ₹30,000
-sarkari tijori mein phas gaye
-Ye us dost ko bhejo
-jiska TDS katta hai,
-par ITR abhi pending hai
-Refund aaye,
-to party wahi dega!
+Day 3 (remake, 10 Dec 2026, owner's new style: one idea, two friends, no advice)
+Characters: Rahul (blue cap) — voice ElevenLabs "Shubham" 3aVSYngN97kYGwRG442x; Priya (pink bow) — voice ElevenLabs "Sia" ryIIztHPLYSJ74ueXxnO; model eleven_v3, one take per line.
+
+RAHUL (hook): Ek tareekh ki deri... aur ₹30,000 ka refund atak sakta hai?
+RAHUL: Welcome to day 3 of 90 days, Money Simply Told!
+PRIYA: Rahul, aaj itna khush kyun hai?
+RAHUL: Mere ₹30,000 TDS mein kate the. Refund aayega, Goa chalenge!
+PRIYA: Achha? ITR file kiya?
+RAHUL: Arre... nahi. Par refund to mera hai na?
+PRIYA: Hai to tera, par aata sirf ITR se hai. Due date to gayi. Ab bacha hai belated return, late fee ke saath, 31 December tak.
+       (on screen: Late fee — income ₹5 lakh tak: ₹1,000; usse zyada: ₹5,000)
+RAHUL: Aur agar January mein bharun to?
+PRIYA: Tab bachta hai sirf ITR-U.
+RAHUL: To usse refund aa jayega na?
+PRIYA: Yahi to twist hai... ITR-U se refund claim ho hi nahi sakta!
+RAHUL: Matlab mera Goa... sarkari tijori mein?
+PRIYA: (hansti hai) Bas ek tareekh ka khel hai, Rahul.
+RAHUL: Ye us dost ko bhejo, jiska refund abhi bhi atka hai!
 (on screen: Follow • Day 4: Minimum due ka jaal?)
 
-[Voice: ElevenLabs Ashish, eleven_multilingual_v2, one take (915 credits), 181 words = 63.5 s natural.
- Too long for 50-55 s, so 4 whole sentences were left out at sentence boundaries (voice not sped up, no word trimmed):
- "Aur chaabi sirf tumhare paas hai!", "Ab kya? Paisa gaya? Abhi nahi!", "Income 5 lakh tak ho to sirf 1,000" (kept on screen),
- "Ek tareekh, aur 25,000 ka fark!", "Aaj hi AIS mein apna TDS check karo" (moved to caption). Final 53.5 s incl. 1.5 s end card.]
-[Sums (Python): salary ₹6,00,000 - standard deduction ₹75,000 + freelance ₹3,00,000 = total income ₹8,25,000.
- New regime FY 2025-26 slabs: 0-4L nil, 4-8L 5% = ₹20,000, 8-12L 10% on ₹25,000 = ₹2,500 -> ₹22,500; rebate 87A (income up to ₹12L, max ₹60,000) -> tax ₹0.
- TDS 10% of ₹3,00,000 = ₹30,000 -> refund ₹30,000. Late fee 234F ₹5,000 (income > ₹5L) -> net ₹25,000.]
+On screen assumption: Rahul ka tax zero, TDS ₹30,000 kata (FY 2025-26).
+Length 54.9 s. Voice untouched (no cut, no speed change); 0.08-0.3 s gaps between lines.
