@@ -127,3 +127,6 @@ Script:
 - Proper SEO every time, separately for Instagram (keyword in the caption's first line, 5 hashtags) and YouTube (keyword-first title under 70 characters ending #Shorts, description, 8-10 tags).
 - Thumbnail: design 3 options (different words or picture), pick the best for curiosity, clarity in 2 seconds and honesty, and use it as the cover on both Instagram and YouTube.
 - Then schedule the same video as an Instagram Reel and a YouTube Short at 19:30 IST.
+
+## No next-day topic on the end card (owner, 10 Dec 2026)
+Do not write "Day N+1: <topic>" (or any next-video promise) at the end of the video. The end is only the share line with a friend. Earlier "PROMISED" notes in REELS_DONE.md no longer bind the next day's topic; choose it by research.

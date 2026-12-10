@@ -16,7 +16,7 @@ PRIYA: Yahi to twist hai... ITR-U se refund claim ho hi nahi sakta!
 RAHUL: Matlab mera Goa... sarkari tijori mein?
 PRIYA: (hansti hai) Bas ek tareekh ka khel hai, Rahul.
 RAHUL: Ye us dost ko bhejo, jiska refund abhi bhi atka hai!
-(on screen: Follow • Day 4: Minimum due ka jaal?)
+(end card: no next-day topic, per owner)
 
 On screen assumption: Rahul ka tax zero, TDS ₹30,000 kata (FY 2025-26).
 Length 54.9 s. Voice untouched (no cut, no speed change); 0.08-0.3 s gaps between lines.
