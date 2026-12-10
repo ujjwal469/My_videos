@@ -120,3 +120,10 @@ Script:
 5. Write at least 3 complete drafts (different situation, hook and twist placement), each as a real chat between Rahul and Priya.
 6. Score each on: hook makes you stop in 1 s, every line pushes to the next, only one idea, no advice lines, sounds like real friends, facts exact, 50-55 s (about 120-135 spoken words with eleven_v3). Rewrite the best one again before voicing.
 7. Read it aloud in your head as the two friends: cut any line that sounds like a lecture or a list of rules.
+
+## Every video unique, example through the characters, SEO + thumbnail + both platforms (owner, 10 Dec 2026)
+- Every video must be unique on its own: new situation, new setting, new hook, new twist visual, new thumbnail idea. Never reuse a past story, scene layout or thumbnail layout.
+- Explain through the characters' own example (Rahul and Priya's real-life situation), not by addressing the viewer as "tum" ("socho tum..." is out). The viewer learns by watching the two friends.
+- Proper SEO every time, separately for Instagram (keyword in the caption's first line, 5 hashtags) and YouTube (keyword-first title under 70 characters ending #Shorts, description, 8-10 tags).
+- Thumbnail: design 3 options (different words or picture), pick the best for curiosity, clarity in 2 seconds and honesty, and use it as the cover on both Instagram and YouTube.
+- Then schedule the same video as an Instagram Reel and a YouTube Short at 19:30 IST.
