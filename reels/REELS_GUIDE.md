@@ -95,3 +95,12 @@ If a number is not available from Metricool, say so; never guess it.
 
 ## Self-check before every post (owner, 9 Dec 2026)
 Before scheduling, watch the whole video through the contact sheet and QA strip and answer honestly: is it interesting from the first second, does every scene make me want the next one, is every number right, does every caption match the voice, does nothing overlap? If any answer is no, fix and re-render before posting.
+
+## Owner's new rules (10 Dec 2026) — these win over anything above that differs
+Owner's feedback on Day 3: the script tried to explain too many things at once and felt like advice; the voice did not sound friendly.
+1. Every video is on one finance topic. Research fresh before every video (what is trending/searched today), and do proper SEO every time, separately for Instagram (caption, keyword, hashtags) and YouTube (title, description, tags).
+2. ONE idea per video. Pick the single most interesting point of the topic and explain only that. No chain of rules (no "TDS + regime + late fee + ITR-U" in one Reel).
+3. Explain, don't advise: show how money works through the story; no "ye karo / aaj hi check karo / file karo" lines.
+4. Structure: curiosity hook in the first second -> the same intro "Welcome to day N of ninety days, Money Simply Told" -> the topic explained through an example of TWO FRIENDS talking (a real-life chat between them, a fresh situation each day) -> the answer/twist near the end -> the same closing share line with a friend.
+5. Rewrite the script until it is fully unique and the best version (best of three or more drafts; reject anything that repeats a past script, hook, story or setting).
+6. Voice must sound friendly and natural, like two friends chatting — not a narrator. Voice chosen by the owner after the 10 Dec samples (see Voice note in REELS_DONE.md).
