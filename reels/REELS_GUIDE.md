@@ -109,3 +109,14 @@ Owner's feedback on Day 3: the script tried to explain too many things at once a
 - Day 3 remake (Rahul & Priya at a chai tapri) is the new baseline; Days 1-2 stay as they are (do not redo old Reels).
 - Voices fixed for every Reel/Short from now on: Rahul = ElevenLabs "Shubham" (3aVSYngN97kYGwRG442x), Priya = "Sia" (ryIIztHPLYSJ74ueXxnO), model eleven_v3, one take per line, emotion tags ([curious], [excited], [laughs], [whispers]...). This replaces "Ashish" for Reels.
 - Owner wants every next video BETTER than Day 3. Raise the 2D quality each day: richer scene backgrounds (props, depth, light), more expressive character acting (hands, head tilt, eyebrows, reactions while the other talks), smoother camera moves between the two friends, a fresh real-life setting every day, and a visual payoff at the twist. Check the contact sheet and fix anything that looks cluttered or overlapping.
+
+## Topic and script come first (owner, 10 Dec 2026) — spend real effort here every day
+Topic (before anything else):
+1. Research today: money news of the day, Google results and "People also ask", rising searches, deadlines and seasonal events, recent Hindi/Hinglish Shorts on the subject.
+2. List 3-5 candidate topics (only the 8 allowed categories), score each 1-5 on: searched now, new to the viewer, relatable, one clear surprising idea, our angle unique. Write the table and the winner's evidence in REELS_DONE.md.
+3. Keep the end-card promise only if it scores well; otherwise pick the stronger topic and keep the promise for a later day.
+4. Reduce the topic to ONE sentence the viewer will remember (the twist). If it needs two sentences, cut it down.
+Script:
+5. Write at least 3 complete drafts (different situation, hook and twist placement), each as a real chat between Rahul and Priya.
+6. Score each on: hook makes you stop in 1 s, every line pushes to the next, only one idea, no advice lines, sounds like real friends, facts exact, 50-55 s (about 120-135 spoken words with eleven_v3). Rewrite the best one again before voicing.
+7. Read it aloud in your head as the two friends: cut any line that sounds like a lecture or a list of rules.
