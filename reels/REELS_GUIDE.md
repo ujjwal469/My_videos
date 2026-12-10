@@ -104,3 +104,8 @@ Owner's feedback on Day 3: the script tried to explain too many things at once a
 4. Structure: curiosity hook in the first second -> the same intro "Welcome to day N of ninety days, Money Simply Told" -> the topic explained through an example of TWO FRIENDS talking (a real-life chat between them, a fresh situation each day) -> the answer/twist near the end -> the same closing share line with a friend.
 5. Rewrite the script until it is fully unique and the best version (best of three or more drafts; reject anything that repeats a past script, hook, story or setting).
 6. Voice must sound friendly and natural, like two friends chatting — not a narrator. Voice chosen by the owner after the 10 Dec samples (see Voice note in REELS_DONE.md).
+
+## Owner confirmed (10 Dec 2026, after Day 3 remake)
+- Day 3 remake (Rahul & Priya at a chai tapri) is the new baseline; Days 1-2 stay as they are (do not redo old Reels).
+- Voices fixed for every Reel/Short from now on: Rahul = ElevenLabs "Shubham" (3aVSYngN97kYGwRG442x), Priya = "Sia" (ryIIztHPLYSJ74ueXxnO), model eleven_v3, one take per line, emotion tags ([curious], [excited], [laughs], [whispers]...). This replaces "Ashish" for Reels.
+- Owner wants every next video BETTER than Day 3. Raise the 2D quality each day: richer scene backgrounds (props, depth, light), more expressive character acting (hands, head tilt, eyebrows, reactions while the other talks), smoother camera moves between the two friends, a fresh real-life setting every day, and a visual payoff at the twist. Check the contact sheet and fix anything that looks cluttered or overlapping.
