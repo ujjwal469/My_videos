@@ -1,0 +1,38 @@
+Day 4 (11 Dec 2026) — Loan and EMI: RBI repo rate 6% ke baad "EMI same" ka matlab
+Twist (one sentence): EMI wahi dikhti hai, par loan chupke se lamba ho jaata hai — Rahul ke case mein 58 EMI aur ₹22.7 lakh zyada.
+Characters: Rahul (blue cap) — ElevenLabs "Shubham" 3aVSYngN97kYGwRG442x; Priya (pink bow) — "Sia" ryIIztHPLYSJ74ueXxnO; eleven_v3, one take per line.
+Setting: Rahul ke naye flat ka griha pravesh (toran, fairy lights, balloons, shifting boxes, kalash, window se city).
+
+FINAL (as voiced and used, 53.9 s):
+PRIYA (hook, 0.3 s): EMI ek rupaya nahi badhi... phir bhi ₹22 lakh zyada?
+   [frame 0 on screen: "EMI SAME... ₹22 LAKH ZYADA?" + ghar ki chimney se udte note]
+RAHUL: [laughs] Arre Priya, pehle mera naya ghar to dekh!
+RAHUL: Welcome to day 4 of ninety days, Money Simply Told!   (9.6 s, party scene chalta rehta hai, chhota DAY 4/90 ribbon)
+RAHUL: 30 ki umar mein apna ghar!
+PRIYA: Badhai ho! Par RBI ne repo rate 6 percent kar diya hai. Teri EMI badhi?
+RAHUL: Bilkul nahi! Bank ka message aaya hai. EMI wahi ki wahi!   [SMS: Rate revised 8.35% se 8.85%, EMI ₹39,757 UNCHANGED]
+PRIYA: [whispers] Bank ne EMI nahi badhai... loan lamba kar diya.
+RAHUL: Kitna lamba?
+PRIYA: Pehle 300 EMI thi. ... Ab 358!   [EMI grid: 25 rows x 12 = 300, phir 58 laal EMI girti hain]
+PRIYA: Aur sab jodo, to ₹22 lakh se zyada.   [Pehle kul ₹1.19 cr, ab kul ₹1.42 cr, +₹22.7 LAKH]
+RAHUL: Yaani main lagbhag 60 ka ho jaunga... tab bhi EMI?   [age bar 30 -> 55 -> 60, budha Rahul]
+PRIYA: [laughs] Haan! EMI wahi dikhti hai... par loan chupke se lamba ho jaata hai.   [iceberg: upar EMI, neeche +58 MAHINE]
+PRIYA: Ye us dost ko bhejo, jo khush hai ki uski EMI nahi badhi!
+(end: no next-day topic)
+
+On screen assumption: Rahul ka home loan ₹50 lakh, 25 saal. Maan lo: rate 8.35% se 8.85%, poora 0.5% badha, loan abhi shuru hua.
+
+Sums (Python, monthly reducing balance):
+ EMI at 8.35%, 300 months, ₹50,00,000 = ₹39,757.20
+ Same EMI at 8.85% -> 358 months (357.14, last one partial) = +58 EMI (4 saal 10 mahine); end age 30+29y10m = ~60
+ Total paid: old ₹1,19,27,159 -> new ₹1,41,98,879; extra ₹22,71,720 (₹22.7 lakh)
+ (For reference only, not in the Reel: EMI if tenure kept = ₹41,447, +₹1,690/month.)
+ Cross-check: Moneycontrol example (₹50 lakh, 25 yr, 7.5% -> 8%) = +49 months, ₹18.39 lakh extra; our formula gives the same (49.8 months, ₹18.39 lakh).
+
+Voice: 17 lines generated (455 credits). Speech came out ~64 s, so whole lines were left out at line breaks (no word cut, no speed change): "Achha? Aur interest rate?", "Wo badha hai... bas aadha percent, yaar!", "To wo badha hua byaaj bhar kaun raha hai?", "Hmm... bank ne kuch to kiya hoga...", "Atthaavan EMI aur?! Yaani lagbhag paanch saal!". Only pure silence trimmed (lead-in silence, the 2 s silent pause inside "300... 358" reduced to 0.9 s).
+
+DRAFTS (scored 1-5: hook / pull / one idea / no advice / real friends / facts / length)
+A (chosen) Griha pravesh, Priya ka hook "EMI ek rupaya nahi badhi... phir bhi ₹22 lakh zyada?", twist late (358 EMI, budha Rahul): 5/5/5/5/4/5/4 = 33
+B Office lift: Rahul boss ko bata raha hai "meri EMI to safe hai"; hook "Aadha percent... aur paanch saal ki EMI extra?"; twist in the middle with a calculator: 4/4/5/5/3/5/4 = 30 (setting dull, twist too early)
+C Gym: Rahul ko bank SMS aata hai treadmill par; hook "Rahul 60 saal ka hoke bhi EMI bharega?"; twist at start, then explanation: 4/3/4/5/4/5/4 = 29 (answer given away in the hook)
+Rejected lines: "EMI badhwa lo" type lines (advice), repo rate history (second idea), RBI reset-option rule (second idea).

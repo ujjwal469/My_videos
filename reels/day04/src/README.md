@@ -1,0 +1,6 @@
+Day 4 (Rahul & Priya, griha pravesh) source — improves on Day 3.
+Work folder needs work/ and out/. Order: python3 prep.py (reads gen.json: all 17 eleven_v3 lines with word times and content URLs (URLs expire); lines.py picks 12 of them + the caption chunks; downloads, joins with short gaps, writes work/vo.wav and work/t.json) -> python3 qa.py > work/fr.txt && python3 sheet.py out/sheet.png $(cat work/fr.txt) -> python3 audio.py (work/mix.wav) -> python3 render.py (work/v.mp4) -> ffmpeg -i work/v.mp4 -i work/mix.wav -af loudnorm=I=-15:TP=-1.5:LRA=11 -c:v copy -c:a aac out/video.mp4 -> python3 cover.py (3 thumbnail options, B used).
+New vs Day 3: eyebrows + floor shadows on characters (base.py), rich room background with parallax (window + city, toran, fairy lights, balloons, boxes, wooden floor), smooth camera drift instead of zoom pop, hook fully on screen at frame 0, intro said over the running party scene (small DAY ribbon only), EMI grid twist (300 -> 358), old-Rahul aging, iceberg payoff.
+Voice rule: nothing cut or sped up. Only pure silence before a line's first sound is reduced to 0.06 s, the silent dramatic pause in line 11 is reduced to 0.9 s, and line 1 is split in its silent gap so the intro sits inside it.
+Poppins has no → ≈ ≠ glyphs: write words instead.
+Needs pip pycairo and the Poppins font.
