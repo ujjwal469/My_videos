@@ -1,38 +1,24 @@
-Day 4 (11 Dec 2026) — Loan and EMI: RBI repo rate 6% ke baad "EMI same" ka matlab
-Twist (one sentence): EMI wahi dikhti hai, par loan chupke se lamba ho jaata hai — Rahul ke case mein 58 EMI aur ₹22.7 lakh zyada.
-Characters: Rahul (blue cap) — ElevenLabs "Shubham" 3aVSYngN97kYGwRG442x; Priya (pink bow) — "Sia" ryIIztHPLYSJ74ueXxnO; eleven_v3, one take per line.
-Setting: Rahul ke naye flat ka griha pravesh (toran, fairy lights, balloons, shifting boxes, kalash, window se city).
+Day 4 (11 Dec 2026, FINAL, made after the owner rejected the EMI version) — Budgeting & Saving: mehengai (inflation) vs savings account
+Twist / Aaj ki seekh: Byaaj mehengai se kam ho, to paisa badhkar bhi ghatta hai.
+Mystery hook (0.25 s, frame 0 text "PAISA BADHA... PHIR BHI GHAATA?!"): Rahul's passbook went up, yet he is in loss — how?
+Aha (shown visually): +₹2,500 green bar vs +₹6,000 red bar; cart loses items; seesaw byaaj +₹2,500 vs mehengai +₹6,000.
+Words explained on the spot: byaaj = bank ka inaam; mehengai = daam badhna.
+Voices (fixed for 90 days): Rahul = Shubham 3aVSYngN97kYGwRG442x, Priya = Sia ryIIztHPLYSJ74ueXxnO, eleven_v3, one take per line, nothing cut or sped up. 42.7 s.
 
-FINAL (as voiced and used, 53.9 s):
-PRIYA (hook, 0.3 s): EMI ek rupaya nahi badhi... phir bhi ₹22 lakh zyada?
-   [frame 0 on screen: "EMI SAME... ₹22 LAKH ZYADA?" + ghar ki chimney se udte note]
-RAHUL: [laughs] Arre Priya, pehle mera naya ghar to dekh!
-RAHUL: Welcome to day 4 of ninety days, Money Simply Told!   (9.6 s, party scene chalta rehta hai, chhota DAY 4/90 ribbon)
-RAHUL: 30 ki umar mein apna ghar!
-PRIYA: Badhai ho! Par RBI ne repo rate 6 percent kar diya hai. Teri EMI badhi?
-RAHUL: Bilkul nahi! Bank ka message aaya hai. EMI wahi ki wahi!   [SMS: Rate revised 8.35% se 8.85%, EMI ₹39,757 UNCHANGED]
-PRIYA: [whispers] Bank ne EMI nahi badhai... loan lamba kar diya.
-RAHUL: Kitna lamba?
-PRIYA: Pehle 300 EMI thi. ... Ab 358!   [EMI grid: 25 rows x 12 = 300, phir 58 laal EMI girti hain]
-PRIYA: Aur sab jodo, to ₹22 lakh se zyada.   [Pehle kul ₹1.19 cr, ab kul ₹1.42 cr, +₹22.7 LAKH]
-RAHUL: Yaani main lagbhag 60 ka ho jaunga... tab bhi EMI?   [age bar 30 -> 55 -> 60, budha Rahul]
-PRIYA: [laughs] Haan! EMI wahi dikhti hai... par loan chupke se lamba ho jaata hai.   [iceberg: upar EMI, neeche +58 MAHINE]
-PRIYA: Ye us dost ko bhejo, jo khush hai ki uski EMI nahi badhi!
-(end: no next-day topic)
+RAHUL (hook, shocked): Mere bank mein paise badhe... phir bhi main ghaate mein?!
+RAHUL: Ek lakh rakhe the, ab ek lakh dhaai hazaar!
+RAHUL: Welcome to day 4 of ninety days, Money Simply Told!   (7.4 s, story continues in a kirana store, small DAY 4/90 ribbon)
+PRIYA: Byaaj, yaani bank ka inaam. Par jo saaman pichhle saal ek lakh ka tha...
+RAHUL: Wo aaj bhi ek lakh ka, na?
+PRIYA: Nahi, ek lakh chhah hazaar! Ye hai mehengai, yaani daam badhna.
+RAHUL: Matlab paise dhaai hazaar badhe, aur saaman chhah hazaar mehenga?!
+PRIYA (laughs): Haan. Tu saadhe teen hazaar peeche ho gaya.
+PRIYA: Yaani byaaj agar mehengai se kam ho, to paisa badhkar bhi ghatta hai.   (screen: AAJ KI SEEKH)
+PRIYA: Ye us dost ko bhejo, jo sochta hai savings mein paisa sirf badhta hai!
 
-On screen assumption: Rahul ka home loan ₹50 lakh, 25 saal. Maan lo: rate 8.35% se 8.85%, poora 0.5% badha, loan abhi shuru hua.
+On screen assumption: Maan lo: savings par 2.5% byaaj, mehengai lagbhag 6% (Oct 2026: 6.09%).
+Sums (Python): ₹1,00,000 x 1.025 = ₹1,02,500; ₹1,00,000 x 1.0609 = ₹1,06,090 (~₹1,06,000); gap ₹3,500 (₹3,590 exact with 6.09%).
+Sources: MoSPI CPI release 12 Nov 2026 (Oct 2026 CPI 6.09%, food 8.94%) via Down To Earth; Business Today 10 Sep 2026: SBI, PNB, BoB, Canara savings rate 2.50%.
 
-Sums (Python, monthly reducing balance):
- EMI at 8.35%, 300 months, ₹50,00,000 = ₹39,757.20
- Same EMI at 8.85% -> 358 months (357.14, last one partial) = +58 EMI (4 saal 10 mahine); end age 30+29y10m = ~60
- Total paid: old ₹1,19,27,159 -> new ₹1,41,98,879; extra ₹22,71,720 (₹22.7 lakh)
- (For reference only, not in the Reel: EMI if tenure kept = ₹41,447, +₹1,690/month.)
- Cross-check: Moneycontrol example (₹50 lakh, 25 yr, 7.5% -> 8%) = +49 months, ₹18.39 lakh extra; our formula gives the same (49.8 months, ₹18.39 lakh).
-
-Voice: 17 lines generated (455 credits). Speech came out ~64 s, so whole lines were left out at line breaks (no word cut, no speed change): "Achha? Aur interest rate?", "Wo badha hai... bas aadha percent, yaar!", "To wo badha hua byaaj bhar kaun raha hai?", "Hmm... bank ne kuch to kiya hoga...", "Atthaavan EMI aur?! Yaani lagbhag paanch saal!". Only pure silence trimmed (lead-in silence, the 2 s silent pause inside "300... 358" reduced to 0.9 s).
-
-DRAFTS (scored 1-5: hook / pull / one idea / no advice / real friends / facts / length)
-A (chosen) Griha pravesh, Priya ka hook "EMI ek rupaya nahi badhi... phir bhi ₹22 lakh zyada?", twist late (358 EMI, budha Rahul): 5/5/5/5/4/5/4 = 33
-B Office lift: Rahul boss ko bata raha hai "meri EMI to safe hai"; hook "Aadha percent... aur paanch saal ki EMI extra?"; twist in the middle with a calculator: 4/4/5/5/3/5/4 = 30 (setting dull, twist too early)
-C Gym: Rahul ko bank SMS aata hai treadmill par; hook "Rahul 60 saal ka hoke bhi EMI bharega?"; twist at start, then explanation: 4/3/4/5/4/5/4 = 29 (answer given away in the hook)
-Rejected lines: "EMI badhwa lo" type lines (advice), repo rate history (second idea), RBI reset-option rule (second idea).
+Clarity check: every line run through an independent Hindi speech recognizer (Picsart transcribe): all words heard as written (ASR spelled "lakh" as "laag" only).
+Drafts: A (chosen) Rahul's passbook + kirana cart, mystery hook, aha bars: 5/5/5/5/5/5/5. B (FD vs mehengai at a bank queue): answer came too early, 4/4/5/5/4/5/4. C (Papa's ₹1 lakh in a locker for 10 years): too many numbers, 4/3/4/5/4/4/4.

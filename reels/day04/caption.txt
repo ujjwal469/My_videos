@@ -1,11 +1,11 @@
-Repo rate badha, par home loan EMI same rahi? To extra byaaj kahan gaya? 🏠
+Inflation kya hota hai? Savings account mein paisa badha, phir bhi ghaata kaise? 🛒
 
-Rahul ka griha pravesh hai, aur wo khush hai: RBI ne repo rate 6% kiya, phir bhi bank ka message aaya "EMI unchanged". Priya batati hai: bank ne EMI nahi badhai, loan lamba kar diya. 300 EMI ab 358 ho gayi, yaani lagbhag 5 saal aur, aur kul ₹22 lakh se zyada. EMI wahi dikhti hai, par loan chupke se lamba ho jaata hai.
+Rahul ke ₹1 lakh par bank ne byaaj diya, balance ho gaya ₹1,02,500. Par jo saaman pichhle saal ₹1 lakh ka tha, aaj lagbhag ₹1,06,000 ka hai. Paisa ₹2,500 badha, daam ₹6,000. Rahul ₹3,500 peeche! Byaaj mehengai se kam ho, to paisa badhkar bhi ghatta hai.
 
-Ye us dost ko bhejo, jo khush hai ki uski EMI nahi badhi 😄
+Ye us dost ko bhejo, jo sochta hai savings mein paisa sirf badhta hai 😄
 
-Maan lo: home loan ₹50 lakh, 25 saal, rate 8.35% se 8.85% (poora 0.5% badha), loan abhi shuru hua. EMI ₹39,757; usi EMI par 358 mahine; kul bharna ₹1.19 cr se ₹1.42 cr. Har loan ki shartein alag hoti hain.
+Maan lo: savings account par 2.5% byaaj, mehengai lagbhag 6% (October 2026 mein 6.09%). Har bank ka rate aur har ghar ka kharcha alag hota hai.
 Sirf jaankari ke liye, financial advice nahi.
-Source: RBI Monetary Policy Statement, 4 Dec 2026 (repo rate 5.50% se 6.00%); RBI circular on reset of floating rate EMI loans (18 Aug 2023: EMI badhana ya tenure badhana); banks ke RLLR 8.35% se 8.85% (5 Dec 2026). Hisaab: EMI formula.
+Source: MoSPI CPI data (Oct 2026: 6.09%, released 12 Nov 2026); SBI/PNB/BoB/Canara savings rate 2.50% (Business Today, 10 Sep 2026).
 
-#homeloan #reporate #emi #rbi #moneysimplytold
+#inflation #mehangai #savingsaccount #personalfinance #moneysimplytold

@@ -1,6 +1,10 @@
-Day 4 (Rahul & Priya, griha pravesh) source — improves on Day 3.
-Work folder needs work/ and out/. Order: python3 prep.py (reads gen.json: all 17 eleven_v3 lines with word times and content URLs (URLs expire); lines.py picks 12 of them + the caption chunks; downloads, joins with short gaps, writes work/vo.wav and work/t.json) -> python3 qa.py > work/fr.txt && python3 sheet.py out/sheet.png $(cat work/fr.txt) -> python3 audio.py (work/mix.wav) -> python3 render.py (work/v.mp4) -> ffmpeg -i work/v.mp4 -i work/mix.wav -af loudnorm=I=-15:TP=-1.5:LRA=11 -c:v copy -c:a aac out/video.mp4 -> python3 cover.py (3 thumbnail options, B used).
-New vs Day 3: eyebrows + floor shadows on characters (base.py), rich room background with parallax (window + city, toran, fairy lights, balloons, boxes, wooden floor), smooth camera drift instead of zoom pop, hook fully on screen at frame 0, intro said over the running party scene (small DAY ribbon only), EMI grid twist (300 -> 358), old-Rahul aging, iceberg payoff.
-Voice rule: nothing cut or sped up. Only pure silence before a line's first sound is reduced to 0.06 s, the silent dramatic pause in line 11 is reduced to 0.9 s, and line 1 is split in its silent gap so the intro sits inside it.
-Poppins has no → ≈ ≠ glyphs: write words instead.
-Needs pip pycairo and the Poppins font.
+Day 4 FINAL (mehengai vs savings) source — the new "premium stickman" pipeline; start here for Day 5+.
+Needs work/ and out/, pip pycairo, Poppins font.
+1. gen.json: each eleven_v3 line (speaker, content URL — expires, word times without the emotion tag). Download each to work/gNN.wav (curl + ffmpeg -ar 48000 -ac 1).
+2. lines.py: which lines, Roman caption chunks ("~N" = token covers N voice words), gap after each line. python3 prep.py -> work/vo.wav + work/t.json.
+3. look.py: characters person(...,"R"/"P") with shirts, expressive faces (smile, talk, explain, joy, laugh, shock, worry, think, smug), text/pill/glow helpers.
+4. story.py: props (passbook, bank, gift, cart, items, price tag, coins, seesaw) and one function per shot; SH = shot start times from chunk starts T(k). New bright background every shot.
+5. python3 sheet.py out/sheet.png (contact sheet: start, middle, end of every shot) -> fix overlaps -> python3 render.py (work/v.mp4).
+6. python3 audio.py: real SFX from sfx/ (vidIQ sound-effect library) on every new element, ~12 dB under voice -> work/mix.wav. Mux with loudnorm -15 LUFS.
+7. python3 cover.py: 3 thumbnail options -> out/cover_options.png, chosen -> out/thumbnail.jpg.
+Clarity check: upload work/vo.wav (Picsart upload command) and run picsart_media_transcribe; every word must be heard as written.
