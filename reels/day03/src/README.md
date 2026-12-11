@@ -1,0 +1,4 @@
+Day 3 (Rahul & Priya) source — baseline for the two-friends style.
+Work folder needs work/ and out/. Order: python3 prep.py (downloads each voice line listed in lines.py, joins them, writes work/vo.wav and work/t.json with captions and line times) -> python3 qa.py > work/fr.txt && python3 sheet.py out/sheet.png $(cat work/fr.txt) (contact sheet) -> python3 audio.py (soft sound effects, work/mix.wav) -> python3 render.py (work/v.mp4) -> ffmpeg -i work/v.mp4 -i work/mix.wav -af loudnorm=I=-15:TP=-1.5:LRA=11 -c:v copy -c:a aac out/video.mp4 -> python3 cover.py (thumbnail).
+story.py has rahul()/priya() characters (talking mouth follows the speaker's line times), tapri, goa bubble, vault, calendar, toll, form props, captions coloured by speaker. lines.py holds one entry per voice line: speaker, ElevenLabs content URL (expires; regenerate per day), word times from eleven_v3, caption chunks.
+Needs pip pycairo and the Poppins font.
