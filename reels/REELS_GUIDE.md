@@ -130,3 +130,11 @@ Script:
 
 ## No next-day topic on the end card (owner, 10 Dec 2026)
 Do not write "Day N+1: <topic>" (or any next-video promise) at the end of the video. The end is only the share line with a friend. Earlier "PROMISED" notes in REELS_DONE.md no longer bind the next day's topic; choose it by research.
+
+## First 3 seconds fix (owner approved, 11 Dec 2026) — real numbers
+Instagram 3-second skip rate: Day 1 28%, Day 2 37%, Day 3 54% (more than half swiped away). Average watch only 9-15 s of 52-55 s.
+From Day 4:
+- Frame 1 (0.0 s) already shows the most shocking point as HUGE text on screen (the number or the question), with a strong picture and movement — no slow build-up (no clock/calendar warm-up), no blank or zooming-in start.
+- The very first spoken words are the surprising line itself (a question with a number/contrast), said by a character with emotion, within the first 1.5 s.
+- The intro "Welcome to day N of ninety days, Money Simply Told!" moves AFTER the hook and the first story beat (around 6-9 s), said quickly in one breath, while the story visual keeps going behind it (no full-screen DAY badge / logo cards that stop the story).
+- Every 2-3 s something new must answer or deepen the hook so viewers stay past 10 s.
