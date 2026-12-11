@@ -138,3 +138,17 @@ From Day 4:
 - The very first spoken words are the surprising line itself (a question with a number/contrast), said by a character with emotion, within the first 1.5 s.
 - The intro "Welcome to day N of ninety days, Money Simply Told!" moves AFTER the hook and the first story beat (around 6-9 s), said quickly in one breath, while the story visual keeps going behind it (no full-screen DAY badge / logo cards that stop the story).
 - Every 2-3 s something new must answer or deepen the hook so viewers stay past 10 s.
+
+## Owner's rules after Day 4 feedback (11 Dec 2026, afternoon) — these win over everything above that differs
+Owner on the first Day 4 video: no curiosity, nothing learned, poor quality ("main khud ise nahi dekh raha, viewer kaise dekhega"). Both posts were moved to draft.
+1. Length 40 to 45 seconds (not 50-55). With eleven_v3 Shubham/Sia that is about 80-90 spoken words including the intro and share line; plan for it so no line has to be dropped.
+2. Hook = the first 3-4 seconds, built to force the viewer to stay: a real-life mystery the viewer cannot answer (e.g. "Maine poore saal EMI bhari... aur loan sirf ₹36,000 kam hua?"). Huge text + strong moving picture from frame 0, spoken within 1.5 s.
+3. Every second must hold: curiosity and the wish to learn in every video. Each line opens a small question or answers one; nothing that is only decoration (no party/scene-setting lines with no information).
+4. The video must contain an "aha" moment — the WHY behind the fact, shown visually (e.g. the EMI split into byaaj vs mool), not just a fact or a list of numbers. Max 4-5 numbers per video, each one explained on screen.
+5. What makes the owner want to learn: a real-life story (Rahul & Priya feel like real friends), the "aha" moment, and a mystery/question at the start. All three in every video.
+6. Sound effect on every element that appears or changes (pop, whoosh, ding, cash, stamp...), soft under the voice; still no music.
+7. Captions proper: every spoken word, exact spelling, synced, readable, never covering the key visual.
+8. Voice clarity: the owner heard some words not spoken clearly. After generating, transcribe every line (creative_transcribe_audio) and compare with the script; if any word is unclear or wrong, regenerate THAT line once with simpler spelling (English money words in Roman, Hindi in Devanagari, no long tags). This is the only allowed retry. Keep the voices Shubham (Rahul) and Sia (Priya).
+9. Topic: fresh finance topic every day from research, proper SEO words for both platforms (as before).
+10. Look: the owner will send a reference channel/video for the visual style. Until then use the "premium stickman" look from reels/day04/v2/look.py (bigger characters with shirts and expressive faces, one idea per frame, clean backgrounds, no clutter such as info bars, toran, balloons).
+11. Self-test before posting: "Would I watch this to the end, and did I learn one new thing and its why?" If not, do not schedule; tell the owner.
