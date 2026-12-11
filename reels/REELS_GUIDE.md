@@ -1,4 +1,5 @@
 # Instagram Reels guide (@moneysimplytold)
+**Mission (owner, 11 Dec 2026):** Money Simply Told is a finance page. Every video must give the viewer real knowledge they can learn from, be full of hook and curiosity, and make their interest grow second by second so they want to watch to the end. Simple words, round numbers, every concept made clear. If a video does not do this, it is not posted.
 Owner's rules for the daily Reel. For Reels these win over CHANNEL_GUIDELINES.md where they differ.
 Topics, education-only, no promotion and fact rules of CHANNEL_GUIDELINES.md still apply.
 
