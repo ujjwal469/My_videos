@@ -1,0 +1,32 @@
+Day 5 (12 Dec 2026) — Credit Card & CIBIL: credit card minimum due ka jaal
+Twist / Aaj ki seekh: Minimum due karz khatam nahi karta, bas use zinda rakhta hai.
+Mystery hook (0.19 s, frame 0 text "₹2,500 BHARE... KARZ GHATA SIRF ₹500?!"): Priya paid ₹2,500 on her card, yet the debt went down only ₹500 — where did the rest go?
+Aha (shown visually): ₹2,500 = 5 notes of ₹500; 4 notes go into the BYAAJ monster's mouth (₹2,000), only 1 note reaches the KARZ pile (₹500); bar ₹2,000 BYAAJ | ₹500.
+Words explained on the spot: minimum due = late fee se bachne ki sabse chhoti rakam; byaaj = udhaar ki keemat; 3.5% har mahine = saal ka 42% (12 boxes x 3.5%).
+Setting: Delhi metro ride (new; Day 3 chai tapri, Day 4 kirana store). Priya has the problem, Rahul explains (swapped from Days 3-4).
+Voices (fixed for 90 days): Rahul = Shubham 3aVSYngN97kYGwRG442x, Priya = Sia ryIIztHPLYSJ74ueXxnO, eleven_v3, one take per line, nothing cut or sped up (only pure silence before/after a line's sound shortened). 45.0 s.
+
+PRIYA (hook, shocked): Maine credit card ke ₹2,500 bhare, aur karz ghata sirf ₹500?!
+RAHUL: Wo ₹50,000 wala laptop? Bas minimum due bhara?
+RAHUL: Welcome to day five of ninety days, Money Simply Told!   (8.7 s, story continues in the metro, small DAY 5/90 ribbon)
+RAHUL: Minimum due, yaani late fee se bachne ki sabse chhoti rakam.
+RAHUL: Baaki udhaar par byaaj lagta hai, yaani udhaar ki keemat, har mahine 3.5%!
+PRIYA (shocked): Har mahine?! Yaani saal ka 42%?!
+RAHUL: Haan! Tere ₹2,500 mein se, lagbhag ₹2,000 to byaaj kha gaya.
+PRIYA (sad): Aur karz ke hisse aaye... sirf ₹500.
+RAHUL: Aaj ki seekh: minimum due karz khatam nahi karta... bas use zinda rakhta hai.   (screen: AAJ KI SEEKH)
+PRIYA (laughs): Ye us dost ko bhejo, jo minimum due ko hi poora bill samajhta hai!
+
+On screen assumption: Maan lo: bill ₹50,000 | minimum due 5% = ₹2,500 | byaaj 3.5%/mahina + GST.
+Sums (Python): unpaid after first payment ₹50,000 - ₹2,500 = ₹47,500; byaaj 3.5% = ₹1,662.50, + 18% GST = ₹1,961.75 (~₹2,000);
+ next bill ₹47,500 + ₹1,962 = ₹49,462 (~₹49,500), i.e. ₹2,500 paid but debt down only ₹538 (~₹500). 3.5% x 12 = 42% a year (simple).
+ (With ₹2,500 every month it would take ~39 months and ~₹97,000 to clear ₹50,000 — not used in the Reel, max 5 numbers.)
+ Real interest can be higher: RBI allows interest from the transaction date on the outstanding amount when the bill is not paid in full.
+Sources: RBI Credit Cards Directions 2025 (28 Nov 2025): MAD must avoid negative amortisation; interest-free period suspended if previous bill not fully paid; interest only on outstanding amount, may run from transaction date on partial payment; late fee only if past due > 3 days. Upstox (updated 7 Dec 2026): SBI Card/HDFC/BOBCARD 3.75% a month, Union Bank 3%, Canara 2.5%.
+
+Clarity check: joined voice uploaded to Picsart and transcribed by Picsart's Hindi recognizer (independent of ElevenLabs).
+ First pass: "card" heard as "काट" (line 1) and the [curious] tag was spoken ("QUR") before line 5 -> those two lines regenerated once ("credit कार्ड", no tag, no "..."), the only retry.
+ Second pass: every word heard as written (only recogniser spelling quirks: खटा/घटा, सिफ/सिर्फ़, लगबग/लगभग, बेजो/भेजो).
+Drafts: A (chosen) metro, Priya's mystery "₹2,500 bhare, ₹500 ghata", notes split into byaaj monster: hook 5, pull 5, one idea 5, aha 5, words explained 5, no advice 5, real friends 4, facts 5, length 5.
+ B (gym locker, Rahul "har mahine bharta hoon, bill wahin ka wahin", bucket with a hole): no number in hook, 4/4/5/4/4/5/4/5/5.
+ C (₹50,000 phone -> ₹97,000 after 3 saal of minimum payments): strong hook but too many numbers and assumptions, 5/4/4/4/3/5/4/4/4.

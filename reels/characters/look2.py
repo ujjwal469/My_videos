@@ -13,6 +13,9 @@ def face2(c,k,t,look=(0,0),who="R"):
         ex=s*32
         if k in("joy","laugh"):
             c.set_line_width(8);c.set_line_cap(1);col(c,INK);c.new_sub_path();c.arc(ex,0,14,math.pi*1.1,math.pi*1.9);c.stroke();continue
+        if k!="shock" and (t+(0.7 if who=="P" else 0))%3.4<.12:
+            # blink (v2.1, Day 5): closed lids for ~4 frames every 3.4 s
+            c.set_line_width(7);c.set_line_cap(1);col(c,INK);c.new_sub_path();c.arc(ex,-6,14,math.pi*.15,math.pi*.85);c.stroke();continue
         big=1.22 if k=="shock" else 1
         ell(c,ex,-4,14*big,18*big);fs(c,WHT,INK,5)
         circ(c,ex+lx*5,-1+ly*5,8.5*big);fill(c,(.25,.15,.1));circ(c,ex+lx*5,-1+ly*5,4.5*big);fill(c,INK);circ(c,ex+lx*5+3,-5+ly*5,3);fill(c,WHT)
