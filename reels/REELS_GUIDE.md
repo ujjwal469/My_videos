@@ -178,3 +178,9 @@ Data (full tables in reels/ANALYSIS.md): Instagram 3-s skip Day 1 28%, Day 2 37%
 10. Caption/SEO: keep keyword question first line. YouTube tags: add the Hindi (Devanagari) form of the main keyword (e.g. "क्रेडिट कार्ड मिनिमम ड्यू") besides Hinglish and English.
 11. Posting time: keep 19:30 IST (only Day 1 went at 17:00; one data point is not enough).
 12. Topics for 14-20 Dec are in reels/WEEK_PLAN.md (research fresh each day; swap only for a bigger story, and say why).
+
+## Owner approved (13 Dec 2026): intro moves to the END — from Day 7 (14 Dec)
+This replaces point 3 of "Changes from Sunday analysis (13 Dec 2026)" and every earlier rule that puts "Welcome to day N..." at the start or around 6-9 s.
+- No spoken intro at the start. From frame 0 a small "DAY N/90" label sits in a corner (inside the safe area, never over the key visual or captions), shown only, not spoken.
+- Flow: 0-4 s hook (two ₹ numbers in contrast + a new number) -> 4-8 s first mini-reveal -> story with Rahul & Priya and the aha visual -> "Aaj ki seekh" -> 2 s "Yaad rakho" card -> spoken "Money Simply Told, Day N of 90!" (about 1.5 s) -> share line with a friend.
+- It is a 7-day test. Next Sunday's report must compare Days 7-13 with Days 1-5 on 3-second skip rate, average watch time and the YouTube retention curve between 5 and 12 s, and say plainly whether it helped. If it did not help, go back to the short intro after the first mini-reveal.
