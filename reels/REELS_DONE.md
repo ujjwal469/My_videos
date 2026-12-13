@@ -70,3 +70,5 @@ Final check (owner rule 20 / task step):
 (d) No glitch in contact sheet and QA strip? YES after fixes (bill "Minimum due" overlap, missing "→" glyph, overlapping notes, 42% text vs Priya's hand, static 6 s seekh background); no black or frozen frames (blackdetect/freezedetect).
 Stickman v2.1: blink added to look2.py face2 (every 3.4 s, Priya offset).
 Credits after Day 5: 115,391 ElevenLabs left (Day 5 used ~407: 10 lines 331 + 2 retries 78). vidIQ: 140 of 150 left (1 keyword call today).
+
+Day 6 (2026-12-13): BEING MADE IN ANOTHER SESSION (owner asked at 10:20 IST on 13 Dec to start today's Reel right away, with the new rules). The daily Reel task must NOT make or schedule a Day 6 Reel/Short today; it should stop and say so. This line is replaced by the Day 6 notes when done.
