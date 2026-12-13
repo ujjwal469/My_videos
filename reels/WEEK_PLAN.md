@@ -2,7 +2,7 @@
 
 Week of Mon 14 Dec - Sun 20 Dec 2026 (Days 7-13). The daily Reel task still researches fresh each morning and may swap a topic if a bigger money story breaks that day; if it swaps, it notes why in REELS_DONE.md. Every topic must still pass the topic gate, the "never repeat" check and the education-only rules; all numbers come from official sources and are checked in Python that day (the numbers below are hook ideas, not final facts).
 Rules from the analysis: spoken first line = two ₹ numbers in contrast about an everyday situation; first mini-reveal before 8 s; short intro after it; "Yaad rakho" number card before the share line.
-Today (Sun 13 Dec, Day 6) is the daily task's own pick; suggestion if nothing bigger: the jumped-deposit scam (Day 8 below) can be pulled forward, then move the Day 13 topic into Tuesday.
+Today (Sun 13 Dec, Day 6): owner asked (13 Dec) that all the new rules above (hook with two ₹ numbers, no spoken intro at the start, "DAY N/90" label, intro + "Yaad rakho" card at the end) apply from today. Topic is the daily task's own pick; suggestion if nothing bigger: the jumped-deposit scam (Day 8 below) can be pulled forward, then move the Day 13 topic into Tuesday.
 
 | Date | Day | Category | Topic (one idea) | Search / trend evidence | Hook idea (spoken in 1.5 s, frame-0 text) | Thumbnail idea |
 |---|---|---|---|---|---|---|
