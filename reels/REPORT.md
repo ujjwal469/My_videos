@@ -66,5 +66,5 @@ Plan (reels/WEEK_PLAN.md):
 - Thumbnail: hook ke dono number. SEO: YouTube tags mein keyword Hindi (Devanagari) mein bhi.
 - Length 40-45 s, time 19:30, do dost — koi badlav nahi.
 - Owner ka haan chahiye: "Welcome to day N" intro ko video ke ant mein le jaana (format change).
-- Credits: ElevenLabs 1,15,391 bache (1,30,203 mein se; reset ~7 Jan 2027). vidIQ 120/150 (aaj 20 laga, reset 11 Jan 2027).
+- Credits: ElevenLabs 1,15,391 bache (1,30,203 mein se; reset ~7 Jan 2027). vidIQ 125/150 (aaj 15 laga, reset 11 Jan 2027).
 
