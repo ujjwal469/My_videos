@@ -72,7 +72,7 @@ Final check (owner rule 20 / task step):
 Stickman v2.1: blink added to look2.py face2 (every 3.4 s, Priya offset).
 Credits after Day 5: 115,391 ElevenLabs left (Day 5 used ~407: 10 lines 331 + 2 retries 78). vidIQ: 140 of 150 left (1 keyword call today).
 
-Day 6 (2026-12-13): BEING MADE IN ANOTHER SESSION (owner asked at 10:20 IST on 13 Dec to start today's Reel right away, with the new rules). The daily Reel task must NOT make or schedule a Day 6 Reel/Short today; it should stop and say so. This line is replaced by the Day 6 notes when done.
+Day 6 (2026-12-13): NOT POSTED. The owner asked at 10:20 IST to start Day 6 in a live session; that session stalled (no work for ~33 hours) and the daily task correctly skipped Day 6 because of the 'being made' note. No Day 6 Reel or Short exists. Day 7 (14 Dec) was made by the daily task as normal.
 
 Day 7 notes (2026-12-14, daily task): Instagram Reel + YouTube Short both scheduled 19:30 IST (Metricool ids 467119855 IG, 467119868 YT), thumbnail option A "₹5,000 MAANGE, ₹4,000 MILE?" on both. YouTube title: "Loan App Processing Fee: ₹5,000 Liye, Haath Mein ₹4,000? #Shorts". 42.7 s, -15.2 LUFS.
 Day 6 check: no Day 6 Reel in the repo or in Metricool's scheduled list; Instagram showed only the Day 5 Reel at 10:50 IST. Day 7 topic was the WEEK_PLAN topic for 14 Dec, so no overlap with the Day 6 suggestion (jumped-deposit scam).
