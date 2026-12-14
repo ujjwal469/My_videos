@@ -1,0 +1,33 @@
+Day 7 (14 Dec 2026) — Loan & EMI / Scams: instant loan app — fee pehle kati, byaaj poore ₹5,000 par
+Twist / Aaj ki seekh: Loan ki asli keemat haath mein aaye paise se naapi jaati hai (₹4,000 mila, ₹5,500 lautaya = ₹1,500 ek mahine ka kharcha).
+Mystery hook (0.18 s, frame 0 text "₹5,000 KA LOAN... HAATH MEIN SIRF ₹4,000?!"): Rahul took a ₹5,000 loan on an app, only ₹4,000 reached him — where did ₹1,000 go?
+First mini-reveal at 7.5 s: app cut ₹1,000 "processing fee" upfront.
+Aha (shown visually): ghost ₹1,000 note ("MILA HI NAHI") with a running BYAAJ METER; then bars MILA ₹4,000 vs LAUTAYA ₹5,500, bracket "₹1,500 EXTRA = ₹1,000 fee + ₹500 byaaj".
+Words explained on the spot: processing fee = loan dene ki fees; byaaj = udhaar ka kiraya.
+Setting: mobile repair shop (Rahul's cracked phone; new — Day 3 chai tapri, Day 4 kirana, Day 5 metro). Rahul has the problem, Priya explains.
+Flow (owner rules 13 Dec): no spoken intro at the start, DAY 7/90 label from frame 0; "Yaad rakho" card (2.3 s) after the seekh; spoken "Money Simply Told, Day 7 of 90!" near the end; then share line.
+Voices (fixed for 90 days): Rahul = Shubham 3aVSYngN97kYGwRG442x, Priya = Sia ryIIztHPLYSJ74ueXxnO, eleven_v3, one take per line, nothing cut or sped up (only pure silence before/after a line's sound shortened). 42.7 s.
+
+RAHUL (hook, shocked): ₹5,000 ka loan liya, aur haath mein aaye sirf ₹4,000?!
+PRIYA: Aur lautane kitne hain?
+RAHUL (sad): Agle mahine, ₹5,500!
+PRIYA: ₹1,000 to app ne pehle hi kaat liye. Processing fee, yaani loan dene ki fees.
+RAHUL: Par byaaj, yaani udhaar ka kiraya, ₹4,000 par lagega na?
+PRIYA: Nahi! Byaaj laga poore ₹5,000 par.
+RAHUL (shocked): Jo ₹1,000 mujhe mile hi nahi, un par bhi byaaj?!
+PRIYA: Haan! ₹4,000 ke liye, ek mahine mein, ₹1,500 extra.
+PRIYA: Aaj ki seekh: loan ki asli keemat, haath mein aaye paise se naapi jaati hai.   (screen: AAJ KI SEEKH, then YAAD RAKHO card: Mila ₹4,000 / Lautaya ₹5,500 / Asli keemat = ₹1,500)
+RAHUL: Money Simply Told, Day 7 of 90!
+RAHUL (laughs): Ye us dost ko bhejo, jo ₹5,000 ke liye loan app khol raha hai!
+
+On screen assumption: Maan lo: loan ₹5,000 | fee ₹1,000 pehle kati | byaaj 10% ek mahine ka, poore ₹5,000 par.
+Sums (Python): fee 20% x ₹5,000 = ₹1,000; mila ₹4,000; byaaj 10% x ₹5,000 = ₹500; lautana ₹5,500; extra ₹5,500 - ₹4,000 = ₹1,500 (37.5% of the ₹4,000 in one month; not shown — max 5 numbers).
+Why realistic: Moneylife (14 Aug 2026) cases — ₹2,000 borrowed, ₹1,300 received; some short-term apps 1% a day (~365% a year); borrower-reported rates 30%-57% across 107+ apps.
+Sources: RBI (Digital Lending) Directions, 2025 (8 May 2025; replaced Guidelines on Digital Lending 2 Sep 2022): APR = all-inclusive cost, shown upfront in the Key Fact Statement; fees not in the KFS cannot be charged; disbursal into the borrower's bank account. Business Today 12 Dec 2026 "Loan app scam alert: 6 red flags" (hidden charges, upfront fees). Moneylife 14 Aug 2026.
+
+Clarity check: joined voice uploaded to Picsart and transcribed by Picsart's Hindi recognizer (independent of ElevenLabs).
+ Pass 1: "ek mahine mein" heard as "एक मिनवें" (line 8) and "loan ऐप" heard as "लोन आप" (share line) -> those two lines regenerated once (commas around "ek mahine mein"; "loan app" in English), the only retry.
+ Pass 2: every word heard as written ("एक महीने में" now clear; line 6 checked separately: "नहीं ब्याज लगा पूरे 5000 पर"); remaining recogniser quirks only: सिफ/सिर्फ़, पंधना सो/पंद्रह सौ, and "app" spelled "आप" in Devanagari (an English-mode pass wrote "loan app" correctly).
+Drafts: A (chosen) mobile repair shop, Rahul's "₹5,000 liye, ₹4,000 mile", ghost ₹1,000 note with byaaj meter: hook 5, pull 5, one idea 5, aha 5, words explained 5, no advice 5, real friends 5, facts 5, length 5.
+ B (Priya, college fees, "₹10,000 maange, 7 din mein ₹13,000 lautane?" — daily 1% rate + fee): two ideas at once (daily rate and fee), too many numbers: 5/4/3/4/4/5/4/4/4.
+ C (Rahul at a bike service, "0% byaaj loan, phir bhi ₹4,000 mile?"): "no-cost" angle needs more explanation, weaker aha: 4/4/4/3/4/5/4/4/4.
