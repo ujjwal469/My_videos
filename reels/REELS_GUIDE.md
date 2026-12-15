@@ -184,3 +184,16 @@ This replaces point 3 of "Changes from Sunday analysis (13 Dec 2026)" and every 
 - No spoken intro at the start. From frame 0 a small "DAY N/90" label sits in a corner (inside the safe area, never over the key visual or captions), shown only, not spoken.
 - Flow: 0-4 s hook (two ₹ numbers in contrast + a new number) -> 4-8 s first mini-reveal -> story with Rahul & Priya and the aha visual -> "Aaj ki seekh" -> 2 s "Yaad rakho" card -> spoken "Money Simply Told, Day N of 90!" (about 1.5 s) -> share line with a friend.
 - It is a 7-day test. Next Sunday's report must compare Days 6-13 with Days 1-5 on 3-second skip rate, average watch time and the YouTube retention curve between 5 and 12 s, and say plainly whether it helped. If it did not help, go back to the short intro after the first mini-reveal.
+
+## Day numbering change (owner, 15 Dec 2026) — wins over the daily task's own day formula
+Day 6 was missed on 13 Dec and is made late on 15 Dec (owner's order). On 15 Dec the daily task makes nothing. From 16 Dec: Day N = today's date in IST minus 2026-12-09, plus 1 (16 Dec = Day 8, 17 Dec = Day 9 ... Day 90 = 2027-03-08). Never reuse a day number already in REELS_DONE.md.
+
+## Clarity rules (owner, 15 Dec 2026) — win over everything above that differs
+Owner on Day 7 (loan app fee): "script bakwas, kuch samajh nahi aa raha kya samjha rahe ho". What went wrong: five numbers fired in one-line exchanges (₹5,000 / ₹4,000 / ₹5,500 / ₹1,000 / ₹1,500) so the viewer had to do sums; the story never set up who/what/why; the seekh ("asli keemat haath mein aaye paise se naapi jaati hai") was abstract; screens were text and bars, not the thing happening.
+1. One question, one answer. The hook asks one question; later a line answers it in one plain sentence the viewer could repeat to a friend.
+2. Two or three numbers at most (four only if each is on screen at once as a simple tally). No mental maths for the viewer: if a sum matters, say the result in words.
+3. Tell the story in order: what happened first, then next, then the result (cause -> effect). In the first 6 s the viewer knows who, what happened and what the question is.
+4. The mechanism (the WHY) is said in one simple sentence and SHOWN as the action itself (the phone screen, the button pressed, the money moving), not as a chart.
+5. "Aaj ki seekh" is a concrete fact the viewer can use to recognise the situation (e.g. "paisa lene ke liye UPI PIN kabhi nahi lagta"), never an abstract slogan.
+6. 15-year-old test before voicing: read every line aloud as a first-time viewer; if any line needs a pause to think, calculate or guess a word, rewrite it. Score it in the drafts table.
+7. Prefer topics whose idea fits in one sentence everyone can picture (scams, bills, salary, saving, cards); skip ones that need rate maths.
