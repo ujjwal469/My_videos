@@ -24,7 +24,7 @@ E+=[(T(16),"whoosh"),(T(16)+.1,"pop"),(T(17)-.05,"pop"),(T(18),"whoosh"),(T(18),
 E+=[(T(20),"whoosh"),(T(20)+.6,"pluck"),(T(21),"whoosh"),(D["dur"]-1.3,"ding")]
 for t,k in E:
     x=S[k];x=x/max(1e-6,np.abs(x).max());i=int(max(0,t)*SR);b[i:i+len(x)]+=G[k]*x
-m=rd("work/music.mp3")[:n];m=np.pad(m,(0,max(0,n-len(m))));m=m/max(1e-6,np.abs(m).max())
+m=rd("assets/music.mp3")[:n];m=np.pad(m,(0,max(0,n-len(m))));m=m/max(1e-6,np.abs(m).max())
 # duck: music at -24 dB under speech, -17 dB in gaps, smoothed; fade out the last 1.2 s
 fr=SR//50;e=np.array([np.sqrt((v[i:i+fr]**2).mean()) for i in range(0,n,fr)]);sp=(e>.02).astype(float)
 k=np.ones(15)/15;sp=np.clip(np.convolve(sp,k,"same")*1.5,0,1);g=np.repeat(.14-.08*sp,fr)[:n]
