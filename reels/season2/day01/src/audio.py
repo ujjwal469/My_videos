@@ -8,16 +8,20 @@ def rd(p):
 v=rd("work/vo.wav");n=len(v);b=np.zeros(n+SR*5,np.float32)
 S={k:rd(f"sfx/{k}.wav") for k in["whoosh","pop","chaching","drop","ding","scratch","boing","page","boom","pluck","stamp","click"]}
 G={"whoosh":.2,"pop":.28,"chaching":.16,"drop":.22,"ding":.15,"scratch":.16,"boing":.16,"page":.18,"boom":.2,"pluck":.18,"stamp":.2,"click":.18}
-E=[(0,"boom"),(.05,"whoosh"),(.25,"pop"),(T(2),"ding"),(T(2)+.1,"scratch")]
-E+=[(T(3),"whoosh"),(T(3)+.15,"pluck"),(T(3)+.4,"pop")]+[(T(4)+k*.12,"click") for k in range(4)]+[(T(5),"chaching")]
-E+=[(T(6),"whoosh"),(T(6)+.1,"boing")]
-E+=[(T(7),"whoosh"),(T(7)+.8,"ding")]+[(T(8)+k*.125,"click") for k in range(4)]+[(T(9),"drop"),(T(9)+.15,"ding")]
-E+=[(T(10),"boom"),(T(10)+.05,"stamp")]
-E+=[(T(12),"whoosh"),(T(12)+.1,"pop"),(T(13),"pop"),(T(13)+.35,"whoosh"),(T(13)+.6,"drop"),(T(14),"stamp")]
-E+=[(T(15),"whoosh"),(T(15)+.1,"pop"),(T(16),"whoosh"),(T(16)+.5,"click"),(T(16)+.7,"pop")]
-E+=[(T(17)-.4,"whoosh"),(T(17)-.3,"boing"),(T(18),"pop"),(T(19),"whoosh"),(T(19)+.2,"scratch")]
-E+=[(T(20),"whoosh"),(T(20)+.1,"page"),(T(22),"stamp"),(T(23),"stamp")]
-E+=[(T(24),"whoosh"),(T(24)+.6,"pluck"),(D["dur"]-1.3,"ding")]
+E=[(0,"whoosh"),(.05,"pop"),(.3,"pop"),(1.1,"ding")]
+E+=[(T(1),"whoosh"),(T(1)+.05,"pop"),(T(1)+.25,"pop"),(T(1)+.4,"boing"),(T(1)+.6,"pop"),(T(2)-.05,"scratch")]+[(T(2)+.15*i,"pluck") for i in range(3)]
+E+=[(T(3),"whoosh"),(T(3)+.2,"pop"),(T(3)+.5,"ding")]
+E+=[(T(4),"whoosh"),(T(4)+.05,"pop"),(T(4)+1.1,"chaching")]
+E+=[(T(5),"whoosh")]+[(T(5)+.15+i*.28,"click") for i in range(5)]+[(T(5)+1.8,"stamp")]
+E+=[(T(6),"whoosh"),(T(6)+.2,"pop"),(T(6)+.5,"ding")]
+E+=[(T(7),"whoosh"),(T(7)-.05,"chaching"),(T(7)+.7,"pop"),(T(7)+1.3,"pop")]
+E+=[(T(8),"whoosh")]+[(T(8)+.1+i,"page") for i in range(3)]
+E+=[(T(9),"whoosh")]+[(T(9)+i*.22,"pluck") for i in range(5)]+[(T(9)+1.2,"ding")]
+E+=[(T(10),"whoosh"),(T(10)+.1,"chaching"),(T(11)-.05,"boing")]
+E+=[(T(12),"whoosh"),(T(12)+.1,"page"),(T(12)+.7,"page")]
+E+=[(T(13),"whoosh"),(T(13)+.2,"pop"),(T(14),"whoosh"),(T(15)-.05,"boom"),(T(15)+.6,"chaching")]
+E+=[(T(16),"whoosh"),(T(16)+.1,"pop"),(T(17)-.05,"pop"),(T(18),"whoosh"),(T(18),"pop"),(T(18)+.4,"click"),(T(18)+.7,"click")]
+E+=[(T(20),"whoosh"),(T(20)+.6,"pluck"),(T(21),"whoosh"),(D["dur"]-1.3,"ding")]
 for t,k in E:
     x=S[k];x=x/max(1e-6,np.abs(x).max());i=int(max(0,t)*SR);b[i:i+len(x)]+=G[k]*x
 m=rd("work/music.mp3")[:n];m=np.pad(m,(0,max(0,n-len(m))));m=m/max(1e-6,np.abs(m).max())

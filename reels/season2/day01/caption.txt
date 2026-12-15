@@ -1,13 +1,13 @@
-QR code scam: paise lene ke liye QR scan karna padta hai? 🤔
-Save kar lo — agli baar online kuch bechte waqt kaam aayega.
+Same ₹1 lakh, same 10% byaaj… phir Priya ke paise zyada kaise badhe? 🤔
+Simple vs compound interest, ek example se samjho.
 
-Priya ne apna sofa online ₹5,000 mein becha. "Buyer" ne call kiya: "QR scan karo, PIN daalo, paise aa jayenge!" Priya ne scan kiya, PIN daala… aur ₹5,000 DEBITED. Kyunki QR scan karna yaani paise BHEJNA, aur UPI PIN aapki tijori ki chaabi hai.
-Aaj ki seekh: paise lene ke liye na QR lagta hai, na PIN.
+Rahul ko SIMPLE interest mila: byaaj sirf ₹1 lakh (asal) par. Har saal bas ₹10,000, fix. 10 saal baad: ₹2,00,000.
+Priya ko COMPOUND interest mila: har saal ka byaaj paison mein judta gaya, aur us par bhi byaaj laga. ₹10,000 → ₹11,000 → ₹12,100… 10 saal baad: ₹2,59,374 (lagbhag ₹2.6 lakh).
+Aaj ki seekh: compound mein byaaj par bhi byaaj lagta hai.
 
-Ye video us dost ko bhejo, jo online saamaan bechta hai! 📲
+Ye video us dost ko bhejo, jo simple aur compound mein ulajhta hai! 📲
 
-Kahani ek example hai (naam aur rakam maan li gayi hai). Asli case: Hyderabad police (Nov 2026) — sofa bechne wali ek mahila ke QR scan aur PIN se ₹12.2 lakh gaye. Fraud ho to 1930 ya cybercrime.gov.in.
-Sirf jaankari ke liye, financial advice nahi. Awaaz AI se banayi gayi hai.
-Source: Malkajgiri Cybercrime Police advisory (Telangana Today, 25 Nov 2026); OLX Help Centre (QR code scams).
+Example: 10% saalana byaaj, saal mein ek baar compound. Asli rate har jagah alag hota hai.
+Sirf samjhane ke liye, financial advice nahi. Awaaz AI se banayi gayi hai.
 
-#qrcodescam #upifraud #onlinescam #moneytraps #moneysimplytold
+#compoundinterest #simpleinterest #financetips #moneysimplytold #hinglish
