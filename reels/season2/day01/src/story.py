@@ -60,6 +60,7 @@ def rays(c,x,y,k,a,t,n=16):
     c.restore()
 def badge(c):
     rr(c,70,232,330,58,29);fs(c,INK,YEL,4);text(c,"MONEY TRAP #1",235,261,30,YEL,shadow=0)
+    rr(c,414,232,200,58,29);fs(c,WHT,INK,4);text(c,"DAY 1/75",514,261,30,RED,shadow=0)
 def room(c,t,k1=(1,.93,.8),k2=(1,.84,.66)):
     grad(c,k1,k2)
     # window + plant + floor

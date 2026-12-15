@@ -1,4 +1,4 @@
-SAMPLE 01 (15 Dec 2026) — new format test, NOT posted (waiting for the owner's OK)
+SEASON 2, DAY 1 of 75 (15 Dec 2026) — owner chose this new format and restarted the challenge: 75 Reels from today
 Topic: Scams — QR code "paise lene ke liye scan karo" scam while selling online. 43.7 s.
 Format (from reels/research/RESEARCH_15DEC.md): Gullu (gullak mascot) narrator + Priya (flat 2D), AI-drawn poses animated in code, real-looking phone screens, light background music (ElevenLabs Music, ducked), SFX, joke, "Money Trap #1" series badge.
 Voices: Gullu = "Krish - Natural Desi Street Vendor" (wDWBkGduwZWh8SMaxiZ2), Priya = Sia (ryIIztHPLYSJ74ueXxnO), fake buyer = "Kabir - Scheming and Animated" (bsa5s2NZfQkB1xRlnBZA); eleven_v3, one take per line, nothing cut or sped up.
