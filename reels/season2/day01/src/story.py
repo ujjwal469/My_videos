@@ -270,8 +270,6 @@ def s_share(c,u,t):
     q=eo(u*1.4);x,y=lerp(380,620,q),lerp(900,700,q)
     c.save();c.translate(x,y);c.rotate(-.5);c.scale(1.4,1.4);c.move_to(-70,-50);c.line_to(80,0);c.line_to(-70,50);c.line_to(-40,0);c.close_path();fs(c,WHT,INK,7);c.restore()
     actor(c,"g3",800,1400,480,t,T(24)-.05,who="G")
-    if t>D["dur"]-1.3:
-        q=eo((t-D["dur"]+1.3)*3);rr(c,70,1230,520,90,45);fill(c,INK,q);text(c,"MONEY SIMPLY TOLD",330,1275,40,YEL,shadow=0)
     badge(c)
 SH=[(0,s_hook),(T(3),s_call),(T(6),s_waah),(T(7),s_scan),(T(10),s_debit),(T(12),s_chaal),(T(15),s_key),(T(17)-.4,s_joke),(T(20),s_seekh),(T(24),s_share)]
 SPK={"G":(1,.78,.2),"P":(1,.6,.85),"S":(.55,.9,1)}
