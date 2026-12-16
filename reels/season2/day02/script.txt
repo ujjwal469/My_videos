@@ -1,0 +1,41 @@
+Reel 2 — Credit score (CIBIL) kya hota hai — 44.1 s — Instagram only, 17 Dec 2026 18:00 IST
+Cast: Gullu (narrator, Krish wDWBkGduwZWh8SMaxiZ2), Rahul (Shubham 3aVSYngN97kYGwRG442x), Priya (Sia ryIIztHPLYSJ74ueXxnO); eleven_v3, one take per line, nothing cut or sped up.
+Example: Rahul ki salary Priya se zyada, phir bhi loan Priya ko mila. Priya ne phone ki har EMI time par bhari; Rahul ne credit card bill baar-baar late bhara. Bank ye late payments CIBIL ko batata hai -> Priya ka score 800, Rahul ka 650 (example numbers).
+
+FINAL SCRIPT (voiced)
+G: [excited] राहुल की salary ज़्यादा, पर loan मिला प्रिया को!
+Rahul: [shocked] मेरी salary तो ज़्यादा है!
+G: Bank ने credit score भी देखा।
+G: यानी एक नंबर, जो बताता है, आप उधार time पर लौटाते हो या नहीं।
+Priya: [warm] मैंने phone की हर किस्त, यानी EMI, time पर भरी!
+G: पर राहुल ने credit card का bill, बार-बार late भरा।
+Rahul: बस कुछ दिन ही late था!
+G: Bank हर late payment, CIBIL को बता देता है।   (on screen: "CIBIL — sabke udhaar ka hisaab")
+G: इसलिए प्रिया का score आठ सौ, राहुल का छह सौ पचास।
+G: आज की सीख: credit score कमाई नहीं, उधार लौटाने की आदत दिखाता है।
+G: ये video उस दोस्त को भेजो, जो bill की तारीख़ भूल जाता है!
+(First long version of the CIBIL line, "...जो सबके उधार का हिसाब रखता है", made the voice 48 s; replaced by the short line, explanation kept on screen.)
+
+Words explained on the spot: credit score = ek number jo batata hai aap udhaar time par lautaate ho ya nahi (300-900 on screen); EMI = har mahine ki kist; CIBIL = sabke udhaar ka hisaab rakhne wali company (screen); late payment = due date ke baad bhara bill.
+Numbers: 800 and 650 (example, said "example ke numbers" on screen); 300-900 range on screen only.
+
+DRAFTS (score /5: hook in 1.5 s, one idea, story in order, 15-year-old test, no advice, fits 40-45 s)
+| Draft | Idea | Scores | Total |
+|---|---|---|---|
+| A (CHOSEN) | Rahul earns more, loan goes to Priya; reason = repayment habit -> score | 5/5/5/5/5/4 | 29 |
+| B | Priya and Rahul apply for the same credit card; Rahul's phone-EMI shop rejects him ("score kam") | 4/4/4/4/5/4 | 25 |
+| C | "Ek late bill ka nishaan 3 saal" — how long a late payment stays on the report | 4/3/3/3/5/3 | 21 (needs a fact we could not pin to an official source today) |
+
+TOPIC TABLE (searched now / new to viewer / relatable / one clear idea with visual why / 15-year-old can follow, 1-5)
+| Candidate | Scores | Total |
+|---|---|---|
+| Credit score (CIBIL) kaise banta hai (WINNER, guide "Next topics" #5) | 5/4/5/5/5 | 24 |
+| Rule of 72 (paisa kitne saal mein double) | 3/4/3/5/4 | 19 (too close to Reel 1 compounding) |
+| EMI ke andar byaaj vs mool | 3/3/4/4/3 | 17 (needs rate maths) |
+| SIP kya hai | 4/3/4/3/3 | 17 |
+| No Cost EMI ka sach | 4/3/4/4/4 | 19 (overlaps old Day 1 phone EMI hidden costs) |
+
+Evidence: vidIQ keyword research (IN, 17 Dec): "credit score" ~6.2 lakh searches/month worldwide (India 22%, ~1.38 lakh in India); "cibil score kya hota hai" +86.6% growth. News: RBI Credit Information Reporting amendment (press release 2025-26/1626, 4 Dec 2025) — banks send credit data to credit bureaus weekly (taxmann, Angel One, Outlook Money), many fresh 2026 "CIBIL new rules" pieces (Paisabazaar, SMFG, IIFL, Equifax).
+Sources: TransUnion CIBIL "All you need to know about CIBIL score" (cibil.com): score 300-900; late payments or EMI defaults hurt the score; lenders look at it when judging a loan application. RBI press release 4 Dec 2025 (weekly reporting to credit information companies).
+Not advice: no "karo / mat karo" line; seekh is a fact.
+Checks: independent recognizer (ElevenLabs Scribe; Picsart had no credits today) heard every word as written in both halves; 44.1 s; -15.0 LUFS; blackdetect/freezedetect clean.

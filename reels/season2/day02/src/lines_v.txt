@@ -1,0 +1,11 @@
+G|[excited] राहुल की salary ज़्यादा... फिर भी loan प्रिया को मिला, राहुल को नहीं!
+R|[shocked] पर मेरी salary तो ज़्यादा है!
+G|Bank ने salary के साथ, credit score भी देखा।
+G|Credit score यानी एक नंबर, जो बताता है कि आप उधार time पर लौटाते हो, या नहीं।
+P|[warm] मैंने phone की हर किस्त, यानी EMI, time पर भरी!
+G|पर राहुल ने credit card का bill, बार-बार late भरा।
+R|बस कुछ दिन ही तो late था!
+G|Bank हर late payment, CIBIL जैसी companies को बता देता है, जो सबके उधार का हिसाब रखती हैं।
+G|इसलिए प्रिया का score आठ सौ, और राहुल का छह सौ पचास।
+G|आज की सीख: credit score आपकी कमाई नहीं, उधार लौटाने की आदत दिखाता है।
+G|ये video उस दोस्त को भेजो, जो bill की तारीख़ भूल जाता है!
