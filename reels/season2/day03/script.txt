@@ -1,0 +1,44 @@
+Reel 3 — Sone ke gehne ka bill: gold rate + making charge + 3% GST — 45.3 s — Instagram only, 19 Dec 2026 18:00 IST
+Cast: Gullu (narrator, Krish wDWBkGduwZWh8SMaxiZ2), Priya (Sia ryIIztHPLYSJ74ueXxnO), Rahul (Shubham 3aVSYngN97kYGwRG442x); eleven_v3, one take per line, nothing cut or sped up.
+Example: Priya ne 10 gram ki 22 carat sone ki chain li (Rahul saath mein). Board par rate ₹1,17,000, bill ₹1,32,561 (~₹15,000 zyada): making charge 10% = ₹11,700, phir 3% GST sone + mazdoori dono par = ₹3,861.
+
+FINAL SCRIPT (voiced)
+G: [excited] सोने का rate एक लाख सत्रह हज़ार, पर प्रिया का bill, एक लाख बत्तीस हज़ार!
+Priya: [shocked] पंद्रह हज़ार ज़्यादा? क्यों?
+G: Board का rate, सिर्फ़ सोने की कीमत है।
+Rahul: तो बाकी पैसे किस बात के?
+G: पहला, making charge, यानी बनाने की मज़दूरी, करीब बारह हज़ार।   (screen: "Yahan sone ka 10% (example) · design ke hisaab se 5% se 30% tak")
+G: फिर तीन percent GST, यानी सरकार का tax।
+G: और ये tax, सोने और मज़दूरी, दोनों पर लगता है।   (aha: 3% GST bracket over both blocks = ₹3,861)
+Rahul: [laughs] मज़दूरी पर भी tax!
+G: आज की सीख: गहने का bill, सोना, मज़दूरी और GST।   (screen tally: ₹1,17,000 + ₹11,700 + ₹3,861 = ₹1,32,561)
+G: ये video उस दोस्त को भेजो, जो शादी के गहने ख़रीद रहा है!
+Earlier longer takes (voice first 54 s, then 46.9 s) were replaced by shorter lines; pauses kept at 0.4-0.45 s, no voice trimmed or sped up.
+
+Words explained on the spot: board ka rate = sirf sone ki keemat; making charge = banaane ki mazdoori; GST = sarkaar ka tax (3% on jewellery).
+Spoken numbers: ₹1,17,000, ₹1,32,000, ₹15,000 (the difference, said out loud), ~₹12,000, 3%. No sum left to the viewer; the tally is on screen.
+WHY (aha): GST is charged on gold value + making charge together, so even the labour gets taxed.
+
+SUMS (Python): 1,17,000 x 10% = 11,700; (1,17,000 + 11,700) x 3% = 3,861; total 1,32,561; extra over rate 15,561 (~15,000).
+Cross-check with Upstox 16 Dec 2026: 22K ₹1,17,100/10 g at 10% making -> ₹1,32,674 (same method).
+
+DRAFTS (score /5: hook in 1.5 s, one idea, story in order, 15-year-old test, no advice, fits 40-45 s)
+| Draft | Idea | Scores | Total |
+|---|---|---|---|
+| A (CHOSEN) | Rate board vs bill: Priya's 10 g chain, ₹15,000 extra = making charge + 3% GST on both | 5/5/5/5/5/4 | 29 |
+| B | Rahul buys a 10 g coin, Priya a 10 g chain, same rate, different bills (making charge differs) | 4/4/4/3/5/4 | 24 (needs two bills, more numbers) |
+| C | Purana gehna exchange: bechne par kam kyun milta hai | 3/3/4/3/5/3 | 21 (deduction rules differ by jeweller, no official source) |
+
+TOPIC TABLE (searched now / new to viewer / relatable / one clear idea with visual why / 15-year-old can follow, 1-5)
+| Candidate | Scores | Total |
+|---|---|---|
+| Gold jewellery bill: making charge + 3% GST (WINNER, guide "Next topics" #10) | 5/4/5/5/5 | 24 |
+| SIP kya hai | 4/3/4/3/3 | 17 |
+| FD par TDS / Form 15G | 3/4/3/4/3 | 17 |
+| Emergency fund | 3/3/4/3/4 | 17 |
+| Digital arrest scam | 4/3/4/4/4 | 19 (scam, not today's explain-a-concept slot) |
+
+Evidence: daily December gold-jewellery-cost articles (Upstox 1, 3, 14, 16 Dec 2026 "22K and 18K cost with 5-30% making charges and GST"), wedding season; vidIQ (IN, 19 Dec): "gold making charges explained" ~4.5k searches/month, "gold jewellery making" ~14.5k, "gold making" ~3.76 lakh (India ~14%).
+Sources: CBIC GST rate schedule (cbic-gst.gov.in goods rates booklet: HSN 7108 gold and 7113 articles of jewellery, 3%); Upstox, "Gold jewellery rates today December 16, 2026" (22K ₹1,17,100 per 10 g via Goodreturns; making 5-30% of gold value; GST 3% on gold value + making charges).
+Not advice: no "karo / mat karo" line; seekh is a fact.
+Checks: independent recognizer ElevenLabs Scribe (speech-to-text, different model from the TTS; Picsart had 0 credits, resets 22 Dec) on both halves — every word heard as written; 45.3 s; -15.2 LUFS; blackdetect/freezedetect clean.
