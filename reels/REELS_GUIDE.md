@@ -224,3 +224,22 @@ Owner: "Har video example ke through samjhaya jayega, background screen har 2 se
 - Video ready by 06:00 IST, posted on Instagram at 18:00 IST (scheduled task runs 04:17 IST).
 - No "#" / MONEY TRAP badge anywhere.
 - Reusable assets in reels/season2/day01/src/assets: Gullu g1-g5, Priya p1-p6 (p5 cheering, p6 holding money bag), Rahul r1 (shrug with bag), r2 (shocked), r3 (holding bag), scammer s1, music.mp3.
+
+## Changes from Sunday analysis (20 Dec 2026) — follow from Monday 21 Dec (Reel 4)
+Data (full tables in reels/ANALYSIS.md, 20 Dec): Season 2 Reels 1-3 + old Day 7 on Instagram: views 116 / 110 / 197* / 143, 3-s skip 40.4% / 47.6% / 41.2%* / 53.5%, average watch 9.1 / 9.6 / 11.7* / 10.5 s of 43-45 s; 0 saves, 1 share, 0 comments, followers stuck at 2 (*Reel 3 only 13 h old). These rules sit on top of the owner's standing format (15 Dec); they change nothing in cast, voices, cadence, no-intro or education-only rules.
+1. Script, seconds 4-15 (BIG change, 4 of 4 Reels agree): the average viewer leaves at the FIRST explanation/definition line, which starts at 6-11 s (Reel 1 "simple interest mila: byaaj sirf ek lakh par" at 5.8 s; Reel 2 "yaani ek number jo batata hai…" 7.9-13.6 s; Reel 3 "Board ka rate sirf sone ki keemat" 11.0 s; Day 7 "Processing fee, yaani…" 7.6 s, YouTube curve 97% -> 66% there). From now:
+   - No stand-alone definition or lesson line before ~15 s. Lines 2-4 move the STORY: what happened next, a second surprise, a proof screen (bill, SMS, app), a character reacting with a question.
+   - A money word is explained in at most 3-4 words inside a story line ("app ne ₹1,000 kaat liye — fees ke naam par") or on screen only; never a 5-second "yaani…" line early.
+   - The full WHY comes after ~15 s, as the aha visual (unchanged).
+   - Drafts table gets a new score: "0-15 s = only story, no lecture" (1-5); reject a draft below 4.
+2. Topic choice (3 Reels agree): Reels where a real purchase/payment came out bigger than expected got the most reach (old Day 1 phone EMI 232, old Day 5 card minimum due 869, Reel 3 gold bill 197 in 13 h) vs pure concepts (compound 116, CIBIL 110, inflation 114, PPF 125). In the topic table give "bill shock on a real purchase/payment of this season" a bonus +3. Pure concepts (Rule of 72, NAV, SIP) only when told as a bill/payment shock ("Priya ne X diya, Rahul ne Y, kyun?").
+3. Hook (small): the 13 Dec "two ₹ numbers that already happened" rule stays the default but is no longer a must (Day 7 had it and got 53.5% skip; Reel 1 without it got 40.4%). Keep the hook a contrast between two people/amounts, spoken within 2 s, at most ~12 words.
+4. Frame 0 / visuals (small): frame 0 shows the money object itself big (the bill, price tag, phone screen or SMS) next to the shocked character, with the hook text; Gullu can talk over it. Rest of the visual rules unchanged (background every 2-3 s, SFX on each new element).
+5. Save trigger (small; Season 2 had 0 saves): the "Aaj ki seekh" screen becomes a clean 3-line "hisaab" card (e.g. "Rate ₹1,17,000 + mazdoori ₹11,700 + GST ₹3,861 = ₹1,32,561"), held ~2 s, worth a screenshot. Caption line 2: one reason to save ("Save kar lo, agli baar bill dekhte waqt kaam aayega" style, wording changes daily, no advice).
+6. Share line (unchanged): one very specific friend tied to the story (Reel 3's "dost jo shaadi ke gehne khareed raha hai" got the week's only share).
+7. Pace and length (unchanged): 40-45 s, ~2 words/s, 0.35-0.5 s gaps; the leak is at 6-15 s, not at the end.
+8. Thumbnail (unchanged): 3 options, pick best; no CTR data yet.
+9. Caption/SEO (small): keyword question in line 1 (exact phrase from that day's research, e.g. "No cost EMI kya sach mein free hai?"); one of the 5 hashtags is the main keyword; keep "Sirf jaankari ke liye, financial advice nahi." and the Source line.
+10. Posting time: keep 18:00 IST (no difference between 18:00 and 19:30 in the data).
+11. Topics for 21-27 Dec are in reels/WEEK_PLAN.md (Reels on 21, 23, 25, 27 Dec; research fresh each day, swap only for a bigger story and say why).
+12. Waiting for the owner (do NOT do without a yes): restarting YouTube Shorts with the same video (Day 7 got 22.4 s / 52% viewed on YouTube vs 10.5 s / 24.5% on Instagram; YouTube views fell from 3,216 to ~490 a week after Shorts stopped), and the new Instagram bio suggested in the 20 Dec report.

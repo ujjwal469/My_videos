@@ -1,5 +1,77 @@
 # Sunday reports (newest first)
 
+## Sunday report — 20 Dec 2026 (hafta: Sun 13 - Sat 19 Dec 2026)
+
+Note: Instagram ke numbers Metricool se (har Reel ka ab tak ka total). YouTube ke per-video numbers Metricool mein phir khaali aaye, isliye Windsor.ai (YouTube Analytics) se liye; YouTube data ~15-16 Dec tak hi hai. Reel 3 (gold, 19 Dec) sirf ~13 ghante purana hai — uske numbers kachche hain, judge nahi kiya. Is hafte 4 Reels: purana Day 7 (14 Dec, IG+YT) aur Season 2 ke Reel 1-3 (15, 17, 19 Dec, sirf Instagram).
+
+### a. Hafte ka total (pichhla hafta 6-12 Dec, 5 Reels)
+| | Is hafte (4 Reels) | Pichhle hafte (5 Reels) |
+|---|---|---|
+| IG views | 566 | 1,455 |
+| IG reach (Reels ka jod) | 495 | 1,295 |
+| IG likes / comments | 7 / 0 | 22 / 0 |
+| IG saves / shares | 0 / 1 | 2 / 4 |
+| IG followers | 2 -> 2 (+0, -0) | 1 -> 2 (+1) |
+| YouTube views (channel) | ~487 (13-15 Dec; 15 Dec ke baad koi Short nahi) | 3,216 |
+| YouTube likes / comments / shares | 2 / 0 / 0 | 32 / 1 / 3 |
+| Subscribers | 7 -> 7 (+0) | 1 -> 7 (+6) |
+Pichhle hafte ka bada number zyada-tar ek Reel (credit card minimum due, ab 869 views) se tha. Usko hata dein to dono hafte ~145 views per Reel — matlab growth ruki hui hai.
+
+### b. Har video
+| Din | Topic | Platform | Views | Avg watch | Retention | 3-s skip | Shares | Saves |
+|---|---|---|---|---|---|---|---|---|
+| 14 Dec (old Day 7) | Loan app: ₹5,000 liye, ₹4,000 mile | IG | 143 | 10.5 s / 43 s | 24.5% | 53.5% | 0 | 0 |
+| 14 Dec (old Day 7) | Loan app (same video) | YT | 237 | 22.4 s / 43 s | 52.0% | data nahi mila | 0 | data nahi mila |
+| 15 Dec (Reel 1) | Simple vs compound interest | IG | 116 | 9.1 s / 44 s | 20.6% | 40.4% | 0 | 0 |
+| 17 Dec (Reel 2) | Credit score / CIBIL | IG | 110 | 9.6 s / 44 s | 21.7% | 47.6% | 0 | 0 |
+| 19 Dec (Reel 3)* | Gold ka bill: making + 3% GST | IG | 197 | 11.7 s / 45 s | 25.8% | 41.2% | 1 | 0 |
+*13 ghante purana. Comments sabhi par 0. Follows per Reel: data nahi mila.
+
+### c. Sabse zyada / sabse kam der dekha gaya
+- Sabse zyada: Reel 3 gold bill (11.7 s, 13 ghante mein hi 197 views, hafte ka akela share). Kyun: sabka apna asli kharcha (shaadi ka season), bill ka "₹15,000 zyada kahan se?" wala jhatka, aur share line ek pakke dost se judi.
+  YouTube par sabse achha: Day 7 loan app — 22.4 s, 52% dekha (ab tak ka sabse achha YouTube retention). Wahi video Instagram par sirf 10.5 s.
+- Sabse kam: Reel 1 compound interest (9.1 s) aur Reel 2 CIBIL (9.6 s, skip 47.6%). Kyun: dono "concept" topic the, koi bill ya kata hua paisa nahi; aur 6-8 s par hi Gullu definition samjhane lagta hai ("byaaj sirf ek lakh par", "yaani ek number jo batata hai…") — kahani ruk jaati hai.
+
+### d. Viewer kahan swipe kar rahe hain
+- 3-s skip: Day 7 53.5%, Reel 1 40.4%, Reel 2 47.6%, Reel 3 41.2%. Average 47% (pichhle hafte 42%) — sudhaar nahi.
+- Jahan log chhod rahe hain (avg watch us second par kya chal raha tha):
+  - Day 7, 10.5 s: Priya "₹1,000 to app ne pehle hi kaat liye. Processing fee, yaani loan dene ki fees." (YouTube curve: 6.4 s par 97% -> 12.8 s par 66%)
+  - Reel 1, 9.1 s: Gullu "Rahul ko simple interest mila: byaaj sirf ek lakh par."
+  - Reel 2, 9.6 s: Gullu "Yaani ek number, jo batata hai, aap udhaar time par lautate ho ya nahi." (5.7 s lambi definition)
+  - Reel 3, 11.7 s: Gullu "Board ka rate, sirf sone ki keemat hai."
+- Matlab: 4 mein se 4 Reels mein log PEHLI definition/samjhane wali line par chale jaate hain (6-11 s). Intro hata diya, par uski jagah lecture line aa gayi.
+- Intro-at-end test (aapne 13 Dec ko poocha tha): YouTube par madad hui (12 s par 66% bache, pehle 47-57%; 52% video dekha), Instagram par koi fark nahi. Intro wapas nahi aayega.
+
+### e. Log kya search kar rahe hain (vidIQ, India, mahine ke searches)
+- "no cost emi" ~71k (+63%), "no cost emi explained" ~10.6k, "no cost emi hidden charges" ~4.2k
+- "digital arrest" ~61k (+34%), "digital arrest scam" ~37.7k (+113%)
+- "credit card payment" ~2.2 lakh, "credit card interest explained" ~41k (+96%), "credit card interest free period explained" ~4.5k
+- Pichhle hafte se: loan app, cibil score, gold making charges.
+
+### f. Kya trend kar raha hai + agle hafte ka plan
+Trend: year-end/Christmas sales (No Cost EMI har jagah), digital arrest ke crore-wale case lagatar news mein, 31 Dec belated/revised ITR deadline, ~31 Dec Jan-Mar ke small savings rates, RBI repo 6% ke baad FD rates, 1 Dec se bank charges (ICICI cash charge), shaadi ka season (gold).
+Plan (reels/WEEK_PLAN.md, har doosre din 6 PM):
+- Mon 21: No Cost EMI ka sach — "No Cost EMI pe liya… phir bhi ₹4,000 zyada?"
+- Wed 23: Digital arrest scam — "Video call pe 'CBI'… 2 ghante mein ₹5 lakh gaye?"
+- Fri 25: Credit card interest-free period — "Same card… Priya ko 50 din free, Rahul ko 20?"
+- Sun 27: Bank ke chhupe charges — "₹2,000 rakhe… ₹1,400 bache?"
+- 22, 24, 26: koi Reel nahi (alternate-day). Swap agar news aaye: small savings rates (~31 Dec), FD TDS, Rule of 72.
+
+### g. Analysis ke baad kya badla (REELS_GUIDE.md, Monday se)
+- Script (bada badlav, 4 Reels ek jaisa bol rahe hain): 15 s tak koi alag definition/lecture line nahi. Line 2-4 kahani aage badhayengi (aage kya hua, doosra jhatka, bill/SMS screen). Mushkil shabd 3-4 shabdon mein kahani ke andar ya sirf screen par. Poora "kyun" 15 s ke baad aha visual mein.
+- Topic: "bill bada nikla / paisa kata" wale asli kharche pehle (inki reach 2-6 guna rahi). Concept topic sirf bill-shock kahani ke andar.
+- Hook: do ₹ number wala rule ab zaroori nahi, default hai; 2 s mein do logon/do rakam ka contrast.
+- Visuals: frame 0 par asli cheez badi (bill, price tag, phone screen) + shocked character.
+- Save ke liye: "Aaj ki seekh" ab 3 line ka saaf "hisaab" card, ~2 s; caption line 2 mein save karne ki wajah.
+- SEO: caption ki pehli line mein us din ka exact keyword sawal; ek hashtag main keyword.
+- Same: cast, voices, 40-45 s, 6 PM, no intro, share line.
+- Credits: ElevenLabs 1,09,863 bache (1,30,203 mein se; reset 7 Jan 2027). vidIQ: aaj 4 keyword calls (~20 credits).
+
+### Aapka "haan" chahiye (khud nahi badla)
+1. YouTube Shorts wapas: wahi Reel Short bhi. Data: Day 7 YouTube par 22.4 s / 52% vs Instagram 10.5 s / 24.5%; Shorts band hone ke baad YouTube views ~85% gire.
+2. Instagram bio (followers 12 din se 2 par atke, follow ki koi wajah nahi dikhti). Paste karne ke liye:
+   "Paisa, simple bhasha mein 💰 | Loan, card, EMI, scam — ek kahani se samjho | Har doosre din shaam 6 baje naya Reel | Sirf jaankari, financial advice nahi"
+
 ## Sunday report — 13 Dec 2026 (hafta: 6-12 Dec 2026)
 
 Note: Instagram numbers Metricool se. YouTube ke per-video numbers Metricool mein khaali aaye, isliye Windsor.ai (YouTube Analytics) se liye; YouTube data sirf 10 Dec tak hai, Day 4-5 Shorts ka data nahi mila. Day 4 (~35 ghante) aur Day 5 (~11 ghante) abhi 48 ghante ke nahi — unke numbers kachche hain.
