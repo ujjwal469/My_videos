@@ -1,0 +1,14 @@
+Fitness sample 01 — "Khaane ke baad 5 minute walk" — 31.7 s, 9:16, NOT posted (owner review)
+Cast: Dil (heart mascot, narrator, ElevenLabs "Reyaansh - Joyful, Positive & Happy Guy" YF0CvjsauRzUFoAlUH8w), Priya (Sia ryIIztHPLYSJ74ueXxnO), Rahul (Shubham 3aVSYngN97kYGwRG442x); eleven_v3; 3D-look AI poses in src/assets, animated in cairo.
+Fact base: Buffey et al., Sports Medicine 2022 (meta-analysis, 7 studies, DOI 10.1007/s40279-022-01649-4): light walking of even 2-5 minutes after a meal reduced the post-meal rise in blood sugar vs sitting.
+Script checked by an independent reviewer before voicing (FIX -> 4 lines rewritten: hook as a "kyun" question, "kam kar sakti hai" not "karti hai", "do se paanch", "bistar pakad leta hai").
+1 Dil: Same खाना, same plate... फिर राहुल की sugar कम क्यों बढ़ी?
+2 Priya: मैं तो खाकर सीधा लेट गई!
+3 Rahul: और मैं बस पाँच मिनट टहला।
+4 Dil: प्रिया लेटी रही, तो खाने की चीनी, खून में ज़्यादा चढ़ गई।
+5 Dil: पर राहुल चला, तो उसकी muscles ने वो चीनी, fuel की तरह जला डाली!
+6 Priya: सिर्फ़ चलने से?!
+7 Dil: Study में दिखा: खाने के बाद, दो से पाँच मिनट की हल्की walk भी, sugar का spike कम कर सकती है।
+8 Dil: ये video उस दोस्त को भेजो, जो खाना खाते ही बिस्तर पकड़ लेता है!
+On screen: "Sirf jaankari. Sehat ki dikkat ho to doctor se poochhein." + source line.
+Checks: blackdetect/freezedetect clean; -15 LUFS; contact sheet fixed (meters over faces, top black strip, missing arrow glyph). Speech-to-text check returned the script text itself (tags included), so it was NOT an independent clarity check.
