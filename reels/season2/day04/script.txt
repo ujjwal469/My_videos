@@ -1,0 +1,44 @@
+Reel 4 — No Cost EMI ka sach: byaaj chhoot ke peeche chhupa — ~45.2 s — Instagram only, 21 Dec 2026 18:00 IST
+Cast: Gullu (narrator, Krish wDWBkGduwZWh8SMaxiZ2), Priya (Sia ryIIztHPLYSJ74ueXxnO), Rahul (Shubham 3aVSYngN97kYGwRG442x); eleven_v3, one take per line, nothing cut or sped up.
+Example (maan lo, shown on screen): year-end sale, same laptop, list price ₹50,000. Rahul paid full at once and got ₹4,000 off -> ₹46,000. Priya took No Cost EMI: 10 kishts of ₹5,000 = ₹50,000. In No Cost EMI the shop cuts the price by the interest amount (₹4,000) and the bank adds the same ₹4,000 as byaaj, so the EMI buyer's loan is ₹46,000 + ₹4,000 byaaj = ₹50,000, while a full-payment buyer can get that ₹4,000 as a discount.
+
+FINAL SCRIPT (voiced)
+G: [excited] Same laptop! राहुल ने दिए छियालीस हज़ार, प्रिया ने पचास हज़ार!          (frame 0: "SAME LAPTOP... ₹46,000 vs ₹50,000?!" + laptop + both price tags + shocked Priya)
+Priya: [shocked] पर मैंने तो No Cost EMI लिया था!
+Rahul: [laughs] मैंने पूरे पैसे एक साथ दिए, तो चार हज़ार की छूट मिली।
+Priya: दस महीने, हर महीने पाँच हज़ार। Byaaj तो zero था!                              (screen: calendar 10 + "HAR MAHINE ₹5,000 (kisht)")
+G: Zero दिखा, पर गया नहीं।                                                           (~16.6 s: first explaining line, after the story)
+G: दुकान ने दाम चार हज़ार घटाया, और bank ने वही चार हज़ार byaaj में जोड़ दिया।      (screens: 1. DUKAAN ₹50,000 -> −₹4,000 = ₹46,000; 2. BANK +₹4,000 BYAAJ; Priya ka hisaab ₹46,000 + ₹4,000 = ₹50,000)
+G: यानी byaaj, छूट के पीछे छुप गया।                                                  (aha: bars Rahul ₹46,000 vs Priya ₹46,000 + red BYAAJ ₹4,000 block hidden under a yellow CHHOOT sticker that fades; RBI card)
+Rahul: [shocked] मतलब no cost में भी cost है!
+G: आज की सीख: No Cost EMI में भी byaaj होता है, बस दिखता नहीं।                       (hisaab card held ~6 s: Daam ₹50,000 / Rahul − chhoot ₹4,000 = ₹46,000 / Priya + byaaj ₹4,000 = ₹50,000; "Example (maan lo) · kai baar processing fee alag")
+G: [excited] ये video उस दोस्त को भेजो, जो sale में EMI पे laptop ले रहा है!
+First takes (voice 57 s) were longer: hook "Same laptop, same dukaan… aur Priya ne poore…", two separate dukaan/bank lines, an RBI spoken line and a longer seekh. Replaced by the shorter lines above; the RBI quote became an on-screen card. Pauses 0.35-0.45 s kept.
+
+Words explained on the spot: No Cost EMI = "byaaj zero" (Priya's belief), kisht (on screen with EMI), chhoot = discount (Rahul's line), byaaj shown as the bank's ₹4,000 coins.
+Spoken numbers: ₹46,000, ₹50,000, ₹4,000, 10 mahine x ₹5,000 (no sum for the viewer: hisaab card shows it).
+WHY (aha): the shop gives a ₹4,000 price cut and the bank charges the same ₹4,000 as interest, so EMI total = full price; a cash buyer could keep that ₹4,000 cut.
+Not advice: no "karo / mat karo" line; seekh is a fact.
+
+SUMS (Python): 50,000 − 4,000 = 46,000; 10 x 5,000 = 50,000; 46,000 + 4,000 = 50,000. Implied rate on ₹46,000 repaid as 10 x ₹5,000 = 1.55%/month ≈ 18.5% a year (realistic for card EMI; example only).
+
+DRAFTS (score /5: hook in 1.5 s, one idea, story in order, 15-year-old test, no advice, fits 40-45 s, 0-15 s = only story, no lecture)
+| Draft | Idea | Scores | Total |
+|---|---|---|---|
+| A (CHOSEN) | Same laptop: Rahul full payment ₹46,000 vs Priya No Cost EMI ₹50,000 -> discount and byaaj cancel out | 5/5/5/5/5/4/5 | 34 |
+| B | Priya's No Cost EMI bill shows "interest ₹4,000" and "discount −₹4,000" lines on the card statement, plus processing fee ₹199 + GST | 4/4/4/3/5/4/4 | 28 (three money words, more numbers) |
+| C | Rahul compares the TV price on EMI vs UPI with bank offer | 3/3/4/3/5/4/3 | 25 (bank offers differ, hard to show one fact) |
+15-year-old test: every line read aloud; first version "Dukaan ne laptop ka daam ghataya" + "bank ne byaaj banakar jod diya" merged into one cause -> effect line; "Zero dikha... par gaya kahin nahi" simplified.
+
+TOPIC TABLE (searched now / new to viewer / relatable / one clear idea with visual why / 15-year-old can follow, 1-5; +3 bill-shock bonus per 20 Dec rule 2)
+| Candidate | Scores | Total |
+|---|---|---|
+| No Cost EMI ka sach (WINNER, WEEK_PLAN Reel 4, guide Next topic #4, year-end sales) | 5/4/5/5/5 +3 | 27 |
+| Digital arrest scam (WEEK_PLAN 23 Dec) | 5/3/4/4/5 | 21 |
+| Credit card interest-free period (WEEK_PLAN 25 Dec) | 4/4/4/4/3 | 19 |
+| Rule of 72 (New Year) | 3/4/3/4/3 | 17 |
+| Small savings rates Jan-Mar (not announced yet) | 2/3/3/3/3 | 14 |
+Overlap check: old Day 1 (phone EMI) covered byaaj + processing fee + GST on byaaj on a normal EMI; this Reel is only the "no cost" discount mechanism (cash price vs EMI price) — different lesson, story and hook. Not in any Season 2 script.
+
+Evidence: vidIQ (IN, 20 Dec, WEEK_PLAN): "no cost emi" ~71k searches/month (+62.7%, 95% India), "no cost emi explained" ~10.6k, "no cost emi hidden charges" ~4.2k; Business Today 15 Oct 2026 "No cost EMI vs upfront payment" (₹60,000 phone: ₹3,000 upfront discount forgone + ₹500 fee + GST -> ₹3,590 more on EMI); year-end sales running.
+Sources: RBI circular RBI/2013-14/292 (DBS.CO.PPD No. 3578/11.01.005/2013-14), 17 Sep 2013: "the very concept of zero percent interest is non-existent"; interest in 0% EMI schemes "is often camouflaged"; discount should reduce the loan amount. Business Today, 15 Oct 2026 (upfront discount forgone on no-cost EMI).
