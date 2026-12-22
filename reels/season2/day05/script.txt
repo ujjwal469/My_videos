@@ -1,0 +1,43 @@
+Reel 5 — Digital arrest scam: video call par "arrest" ek drama hai — ~45.0 s — Instagram only, 23 Dec 2026 18:00 IST
+Cast: Gullu (narrator, Krish wDWBkGduwZWh8SMaxiZ2), Rahul (Shubham 3aVSYngN97kYGwRG442x), Priya (Sia ryIIztHPLYSJ74ueXxnO), fake "CBI officer" = scammer (Kabir bsa5s2NZfQkB1xRlnBZA, pose s1). eleven_v3, one take per line, generations_count 1, nothing cut or sped up.
+Example (story, maan lo): Rahul gets an unknown video call; a man in a uniform says he is from CBI and that drugs were found in a parcel in Rahul's name; he tells Rahul not to tell anyone and that he is under "digital arrest"; after ~2 hours of fear he asks Rahul to send all his money to an account "for checking"; Rahul sends ₹2,00,000 and the call ends.
+
+FINAL SCRIPT (voiced, 10 lines, 106 words, ~2.3 words/s, gaps 0.4-0.45 s)
+G: [shocked] राहुल ने कोई crime नहीं किया... फिर भी video call पर arrest हो गया!   (frame 0: "VIDEO CALL PE ARREST?!" + video-call phone with fake officer + shocked Rahul)
+S: मैं CBI से बोल रहा हूँ। आपके parcel में drugs मिले हैं!                          (anjaan video call, "CBI" tag; parcel "TO: RAHUL" + DRUGS stamp)
+R: [shocked] पर मैंने तो कोई parcel भेजा ही नहीं!                                   (parcel crossed out)
+S: किसी को बताना मत। आप digital arrest में हो!                                     (SHHH bubble, Rahul alone; clock "2 GHANTE"; DIGITAL ARREST stamp)
+S: जाँच के लिए, सारे पैसे इस account में भेजो!                                      (Send money screen ₹2,00,000 to "Jaanch Account", coins fly)
+R: [sad] दो लाख भेज दिए... और call कट गया।                                          (bank SMS ₹2,00,000 DEBITED; CALL ENDED; NUMBER BAND)
+G: ये पूरा drama था: पहले डराओ, फिर अकेला करो, फिर पैसे लो।                         (~20.7 s, first explaining line; 3 steps pop one by one = the WHY)
+P: [laughs] मतलब वर्दी नकली थी, बस डर असली था!                                     (aha: officer on the call fades into the hooded scammer, VARDI NAKLI stamp)
+G: आज की सीख: Police, CBI या ED, video call पर arrest नहीं करते।                     (seekh card: POLICE / CBI / ED, call crossed out, "VIDEO CALL PAR ARREST = NAHI", 3-step hisaab rows, Source I4C)
+G: [excited] ये video उस दोस्त को भेजो, जो हर अनजान call उठा लेता है!               (share screen; nothing after)
+
+Words explained on the spot: "digital arrest" = the scammer's word, shown as a drama in 3 steps (darao, akela karo, paise lo); "jaanch" = checking (scammer's excuse, money screen shown at the same time); vardi = uniform (shown on screen).
+Numbers: only ₹2,00,000 (and "2 ghante" on screen). No sums for the viewer.
+WHY (aha): the whole call is a staged drama — fear, isolation, then money; the uniform is fake, only the fear is real.
+Not advice: no "karo / mat karo" line for the viewer (the "kisi ko batana mat" / "paise bhejo" lines are the scammer's words in the story). Seekh is a fact from the I4C advisory.
+
+DRAFTS (score /5: hook in 1.5 s, one idea, story in order, 15-year-old test, no advice, fits 40-45 s, 0-15 s = only story, no lecture)
+| Draft | Idea | Scores | Total |
+|---|---|---|---|
+| A (CHOSEN) | Rahul: no crime, still "arrested" on video call -> parcel/drugs -> "kisi ko mat batao" -> money "for checking" -> ₹2 lakh gone; drama in 3 steps; vardi nakli, darr asli | 5/5/5/5/5/5/5 | 35 |
+| B | Rahul's papa (retired) on a 2-day "digital arrest", ₹5 lakh FD broken, bank manager asks why | 4/4/4/4/5/3/4 | 28 (new side character with no fixed look/voice, longer) |
+| C | Priya gets a "TRAI: aapka number band hoga" call that turns into a police video call | 3/4/4/3/5/4/4 | 27 (two scams in one, harder to follow) |
+15-year-old test: every line read aloud; first plan had a 12-word explaining line "Asli police aise call par arrest nahi karti..." before 15 s -> moved into the seekh; the 3-step WHY line kept short ("pehle darao, phir akela karo, phir paise lo").
+
+TOPIC TABLE (searched now / new to viewer / relatable / one clear idea with visual why / 15-year-old can follow, 1-5; +3 bill-shock bonus where a real payment came out wrong)
+| Candidate | Scores | Total |
+|---|---|---|
+| Digital arrest scam (WINNER, WEEK_PLAN 23 Dec, guide Next topic #14) | 5/4/5/5/5 +3 (₹2 lakh sent) | 27 |
+| Health insurance room-rent limit (WEEK_PLAN 24 Dec) | 3/5/4/4/3 +3 | 22 |
+| FD TDS (WEEK_PLAN 26 Dec) | 3/4/4/4/4 +3 | 22 |
+| Credit card interest-free period (WEEK_PLAN 25 Dec, Christmas shopping) | 4/4/4/4/3 | 19 |
+| Small savings rates Jan-Mar 2027 (announcement ~31 Dec, not out yet) | 2/3/3/3/3 | 14 |
+Never-repeat check: no Season 2 or old-day script covers digital arrest (it appears only as a topic-table candidate in Reel 3/4 script.txt). Different from the QR scam (saved, not posted): there the seller scans a QR; here fear + a fake officer.
+
+Evidence: vidIQ (IN, 20 Dec, WEEK_PLAN; no new vidIQ call today): "digital arrest" ~61k searches/month (+34%), "digital arrest scam" ~37.7k (+113%), "digital arrest scam india" ~7.8k. Web search today: steady 2026 coverage (Business Standard on educated elderly victims; Quick Heal "Digital Arrest Scams 2.0: new tactics in 2026"; Telangana Today / Daily Pioneer features); crore-loss cases listed in WEEK_PLAN.
+Sources: Indian Cyber Crime Coordination Centre (I4C, Ministry of Home Affairs) advisory, reported by PTI (ThePrint, 6 Oct 2024; also Tribune, Deccan Herald, The Federal): "Don't Panic, Stay Alert. CBI/Police/Custom/ED/Judges DO NOT arrest you on video call." National cyber-crime helpline 1930 and cybercrime.gov.in (MHA) named in the caption as information only.
+Voice clarity check (independent): Picsart Hindi recognizer (had 5 credits) on both halves of the joined voice — every word heard as written ("ये" written "यह", same word). No retakes needed.
+Pace: 106 words / 45.0 s = 2.36 words/s (voice untouched; pauses 0.4-0.45 s).
