@@ -243,3 +243,7 @@ Data (full tables in reels/ANALYSIS.md, 20 Dec): Season 2 Reels 1-3 + old Day 7 
 10. Posting time: keep 18:00 IST (no difference between 18:00 and 19:30 in the data).
 11. Topics for 21-27 Dec are in reels/WEEK_PLAN.md (Reels on 21, 23, 25, 27 Dec; research fresh each day, swap only for a bigger story and say why).
 12. Waiting for the owner (do NOT do without a yes): restarting YouTube Shorts with the same video (Day 7 got 22.4 s / 52% viewed on YouTube vs 10.5 s / 24.5% on Instagram; YouTube views fell from 3,216 to ~490 a week after Shorts stopped), and the new Instagram bio suggested in the 20 Dec report.
+
+
+## Owner's order (22 Dec 2026, 22:50 IST) — ROZ REEL (wins over "alternate day" above)
+Owner: "Roz reel". From 23 Dec 2026 one Reel EVERY day, Instagram only, ready by 6 AM, posts 18:00 IST. Everything else in the standing format stays the same (cast, voices, no intro, share line at the end, only explain, 40-45 s, example story, background every 2-3 s, SFX on every element). Reel number N = highest Reel number in the REELS_DONE.md Season 2 table + 1 (Reel 4 was 21 Dec; no Reel on 22 Dec; 23 Dec = Reel 5). The scheduled task is renamed "Money Simply Told — Instagram Reel (daily)". Topics for 23-27 Dec: reels/WEEK_PLAN.md (updated for daily). YouTube Shorts and the bio are still waiting for the owner's yes.
