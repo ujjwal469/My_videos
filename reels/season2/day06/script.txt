@@ -1,0 +1,44 @@
+Reel 6 — Health insurance room-rent limit: bada kamra = doctor/operation ka paisa bhi kam — ~45.0 s — Instagram only, 24 Dec 2026 18:00 IST
+Cast: Gullu (narrator, Krish wDWBkGduwZWh8SMaxiZ2), Rahul (Shubham 3aVSYngN97kYGwRG442x), Priya (Sia ryIIztHPLYSJ74ueXxnO). eleven_v3, one take per line, generations_count 1, nothing cut or sped up.
+Example (maan lo): Rahul's health policy has a room-rent limit of ₹5,000 a day. He is operated and takes a ₹10,000-a-day room (double) for 2 days. Bill: room ₹20,000, doctor + operation ₹80,000, medicines + tests ₹40,000 (= ₹1,40,000). Insurer pays room ₹5,000 x 2 = ₹10,000 (cut ₹10,000) and doctor + operation in the same ratio 5,000/10,000 = half, ₹40,000 (cut ₹40,000); medicines + tests paid in full. Total cut ₹50,000 (paid ₹90,000). Hospital follows differential billing (bigger room = higher fees). Sums checked in Python.
+
+FINAL SCRIPT (voiced, 10 lines, 117 words incl. small particles, 44.97 s, gaps 0.4-0.45 s)
+G: [shocked] राहुल ने hospital में बड़ा कमरा लिया... और insurance ने पचास हज़ार काट लिए!   (frame 0: "BADA KAMRA LIYA... ₹50,000 KATE?!" + hospital bill + shocked Rahul + "INSURANCE: -₹50,000")
+G: Policy में कमरे की limit थी, पाँच हज़ार रोज़। राहुल का कमरा था, दस हज़ार रोज़।          (policy card "Room rent limit ₹5,000/din"; two room cards ₹5,000 vs ₹10,000, DOUBLE!)
+R: [excited] कमरे का extra मैं दे दूँगा... बाकी bill तो पूरा मिलेगा ना?                      (false relief: +₹5,000/din tag, coins; "baaki bill" + ?)
+G: [shocked] नहीं! Doctor और operation का bill भी आधा कर दिया।                               (twist ~15.7 s: doctor, ₹80,000 bar shrinks to ₹40,000, "½ AADHA")
+P: पर क्यों? Doctor तो वही था!                                                              (Priya confused, same doctor)
+G: क्योंकि बड़े कमरे वाले से, hospital fees भी ज़्यादा लेता है।                               (~21.7 s first explaining line: hospital rate card chhota vs bada room = the WHY)
+G: कमरा double, तो ये खर्चे भी आधे मिले।                                                    (bars LIMIT ₹5,000 vs KAMRA ₹10,000 = 2 GUNA; Doctor+operation ½, room ½, Dawai + tests POORE)
+P: [laughs] मतलब कमरे का किराया, पूरे bill को ले डूबा!                                      (aha: claim bill sinks on an anchor "KAMRA")
+G: आज की सीख: कमरा limit से ऊपर, तो doctor और operation का पैसा भी कम मिल सकता है।       (seekh + hisaab card: Kamra extra (2 din) ₹10,000 + Doctor+operation ka ½ ₹40,000 = Kul kata ₹50,000; maan lo line; Source IRDAI)
+G: [excited] ये video उस दोस्त को भेजो, जो hospital में बड़ा कमरा माँगता है!                (share screen; nothing after)
+
+Words explained on the spot: room-rent limit = "policy mein kamre ki limit, ₹5,000 roz" (card: kamre ka kiraya); proportionate deduction never named — shown as "kamra double -> kharche aadhe"; differential billing = "bade kamre waale se hospital fees bhi zyada leta hai" (rate card).
+Numbers spoken: ₹50,000, ₹5,000, ₹10,000 (all round). ₹80,000/₹40,000 only on screen as a bar and in the hisaab card.
+WHY (aha): hospitals charge higher doctor/operation fees for a costlier room, so the insurer pays those "associated" costs in the same ratio as the room limit; medicines and tests are not cut.
+Not advice: no "karo / mat karo" line. Seekh is a fact (IRDAI norm). Caption says policies differ (many have no room limit; ICU, medicines, tests, implants not cut this way).
+
+DRAFTS (score /5: hook in 1.5 s, one idea, story in order, 15-year-old test, no advice, fits 40-45 s, 0-15 s = only story, no lecture)
+| Draft | Idea | Scores | Total |
+|---|---|---|---|
+| A (CHOSEN) | Rahul takes a double room -> "extra main de doonga" false relief -> doctor + operation also halved -> why (rate card) -> kamra double = kharche aadhe -> "kiraya poore bill ko le dooba"; hook "bada kamra... ₹50,000 kaate" | 5/5/5/5/5/4/5 | 34 |
+| B | WEEK_PLAN hook "Bill ₹3 lakh, insurance ne diye sirf ₹2 lakh" with Priya's mother in hospital, proportion maths shown | 4/4/4/3/5/4/4 | 28 (needs a % sum, new side character) |
+| C | Priya vs Rahul same operation, same policy: general room vs private room, claims ₹1,00,000 vs ₹60,000 | 4/4/4/4/5/3/4 | 28 (two parallel stories, too many numbers) |
+15-year-old test: first version said "proportionate" and "differential billing" — removed; first take of the seekh ended "...bill भी कट सकता है" and the recognizer heard "बढ़ सकता है" -> line re-voiced once as "...का पैसा भी कम मिल सकता है" (heard correctly). First full voice was 53.6 s -> 4 lines re-voiced shorter (why, aadhe, seekh, share); one shorter policy take came out longer and was not used.
+Pace: 117 words / 45.0 s = 2.6 words/s by raw count (Hindi particles ने/का/की/से counted as words); natural eleven_v3 speed, voice never sped up, gaps 0.4-0.45 s.
+
+TOPIC TABLE (searched now / new to viewer / relatable / one clear idea with visual why / 15-year-old can follow, 1-5; +3 bill-shock bonus)
+| Candidate | Scores | Total |
+|---|---|---|
+| Health insurance room-rent limit (WINNER, WEEK_PLAN 24 Dec, guide Next topic #11) | 4/5/4/5/4 +3 (hospital bill cut) | 25 |
+| FD TDS (WEEK_PLAN 26 Dec) | 3/4/4/4/4 +3 | 22 |
+| Credit card interest-free period (WEEK_PLAN 25 Dec, Christmas shopping) | 4/4/4/4/3 | 19 |
+| Bank minimum-balance charges (WEEK_PLAN 27 Dec) | 3/3/4/4/5 +3 | 22 |
+| Small savings rates Jan-Mar 2027 (announcement ~31 Dec, not out yet) | 2/3/3/3/3 | 14 |
+No bigger money story today (web search 24 Dec), so the WEEK_PLAN topic stays.
+Never-repeat check: no Season 2 or old-day script covers room rent / health-insurance claims (only listed as a topic-table candidate in Reel 5's script.txt).
+
+Evidence: vidIQ had 0 credits today (keyword call refused, nothing charged) -> web search: steady 2026 personal-finance coverage of room-rent caps cutting the whole claim (Outlook Money "Room rent limits in health insurance: how choosing a costlier room can cut your entire claim", "The health insurance clause that can cut your claim in half", "GST relief on health insurance: room rent caps can still cut your claim"; Angel One "Beware: that fancy hospital room may cut your health insurance coverage by 50%"; Business Standard Nov 2025 "Partial hospital bill payout"). Keywords used: "room rent limit in health insurance", "proportionate deduction", "health insurance claim kam kyun mila".
+Sources: IRDAI circular IRDAI/HLT/REG/CIR/151/06/2020 (11 Jun 2020, modified guidelines on product filing in health insurance business — norms on proportionate deductions): deduction only on "associated medical expenses"; pharmacy and consumables, implants, medical devices and diagnostics are NOT included; not applied by hospitals without differential billing (summary via TeamLease RegTech; draft text 17 Mar 2020 via TaxGuru). Explainer with formula and ICU exclusion: Ditto (joinditto.in). Example numbers are assumptions ("maan lo"), shown on screen and in the caption.
+Voice clarity check (independent): Picsart Hindi recognizer on both halves of the joined voice, then the re-voiced seekh line on its own — every word heard as written (numbers written as digits; "रोज़" written "रोज", "माँगता" written "मांगता").
