@@ -1,0 +1,42 @@
+Reel 7 — Credit card interest-free period: same card, 50 din vs 20 din — 42.4 s — Instagram only, 25 Dec 2026 18:00 IST
+Cast: Gullu (narrator, Krish wDWBkGduwZWh8SMaxiZ2), Rahul (Shubham 3aVSYngN97kYGwRG442x), Priya (Sia ryIIztHPLYSJ74ueXxnO). eleven_v3, one generation per line, generations_count 1, nothing cut or sped up.
+Example (maan lo): Priya and Rahul have the same kind of card; statement (bill) date is the 15th of every month; payment due date 3 Jan for the 15 Dec bill (19 days after the bill). Rahul buys a phone on 14 Dec -> it goes into the 15 Dec bill -> pay by 3 Jan = 20 days. Priya buys on 16 Nov (the day after the 15 Nov bill) -> it waits for the 15 Dec bill -> pay by 3 Jan = 48 days (~50). Python: (3 Jan 2027 - 16 Nov 2026) = 48 days; (3 Jan 2027 - 14 Dec 2026) = 20 days.
+
+FINAL SCRIPT (voiced, 9 lines, 42.38 s, gaps 0.4 s)
+G: [shocked] एक जैसा credit card, पर प्रिया को लगभग पचास दिन free मिले, राहुल को सिर्फ़ बीस!   (frame 0: "SAME CARD... 50 DIN vs 20 DIN?!" + card + Priya cheering "~50 DIN" + shocked Rahul "20 DIN"; 3.2 s "FREE = BINA BYAAJ")
+R: [excited] मैंने चौदह दिसंबर को phone लिया, और अगले ही दिन bill आ गया!       (calendar 14 DEC, phone; bill 15 DEC, "1 DIN BAAD!")
+P: और मैंने सोलह नवंबर को लिया, मेरा bill पूरे महीने बाद आया!                  (calendar 16 NOV, arrow, bill 15 DEC, "1 MAHINA BAAD")
+G: [shocked] पर पैसे भरने की आख़िरी तारीख़, दोनों की एक ही थी: तीन जनवरी!      (twist ~17-22 s: both bills, ?, calendar 3 JAN, "PAY BY: 3 JAN")
+G: क्योंकि card का bill, महीने में एक ही दिन बनता है, पंद्रह तारीख़ को।           (first explaining line at 22.8 s; timeline BILL 15 NOV / 15 DEC / BHARO 3 JAN, Priya + Rahul dots)
+P: [excited] मतलब मैंने bill बनते ही खरीदा, तो एक महीना extra मिला!              (aha: bracket "16 NOV - 15 DEC = EK HI BILL"; bars 48 DIN vs 20 DIN)
+G: आज की सीख: card के free दिन, खरीदने की तारीख़ से बदलते हैं।                    (hisaab card: Priya 16 Nov se 3 Jan 48 din / Rahul 14 Dec se 3 Jan 20 din / Dono ka bill 15 Dec; "Free = bina byaaj, jab poora bill time par bhara"; maan lo + Source RBI)
+G: [excited] ये video उस दोस्त को भेजो, जो हर महीने card से shopping करता है!     (share screen; nothing after)
+Dropped for length (voiced, not used): "दोनों ने card से shopping की... बस खरीदने की तारीख़ अलग थी।" and "उससे पहले के सारे खर्चे, उसी bill में जुड़ते हैं।" (shown on screen as the bracket instead).
+
+Words explained on the spot: free din = "FREE = BINA BYAAJ" on screen at 3.2 s and in the seekh card; bill date = "card ka bill mahine mein ek hi din banta hai"; aakhri tareekh = "paise bharne ki aakhri tareekh"; billing cycle never named (shown as the timeline bracket).
+Numbers spoken: ~50, 20 (days); dates 14 Dec, 16 Nov, 3 Jan, 15 (story dates, shown on calendars, no maths for the viewer).
+Not advice: no "karo / mat karo" line; seekh is a fact. Caption: dates differ per card; free days only if the full previous bill is paid by the due date (RBI).
+
+DRAFTS (score /5: hook in 1.5 s, one idea, story in order, 15-year-old test, no advice, fits 40-45 s, 0-15 s = only story)
+| Draft | Idea | Scores | Total |
+|---|---|---|---|
+| A (CHOSEN) | Same card, Priya ~50 days vs Rahul 20 -> Rahul bought a day before the bill, Priya a day after -> same last date 3 Jan -> bill banta hai ek din -> "bill bante hi khareeda = ek mahina extra" | 5/5/5/5/5/5/5 | 35 |
+| B | WEEK_PLAN hook "1 tareekh ko 50 din, 30 tareekh ko 20 din" with one person and a billing cycle 1-30 explained | 4/4/4/3/5/4/3 | 27 (needs the word "billing cycle" early) |
+| C | Bus metaphor: "bill ek bus hai jo 15 tareekh ko chalti hai" — Rahul catches it at the last minute, Priya just missed the previous one | 4/4/4/4/5/3/4 | 28 (metaphor + story = two ideas, too long) |
+15-year-old test: removed "statement date", "billing cycle", "grace period"; "free" explained as bina byaaj on screen.
+Length: first full voice 54 s (long "..." pauses) -> 6 lines re-voiced without "..." and 2 lines dropped -> 42.38 s; pauses 0.4 s kept, voice never cut or sped up.
+
+TOPIC TABLE (searched now / new to viewer / relatable / one clear idea with visual why / 15-year-old, 1-5; +3 bill-shock bonus)
+| Candidate | Scores | Total |
+|---|---|---|
+| Credit card interest-free period (WINNER, WEEK_PLAN 25 Dec, guide Next topic #7, Christmas/New Year card shopping) | 4/5/5/5/4 | 23 |
+| FD TDS (WEEK_PLAN 26 Dec) | 3/4/4/4/4 +3 | 22 |
+| Bank minimum-balance charges (WEEK_PLAN 27 Dec) | 3/3/4/4/5 +3 | 22 |
+| Rule of 72 (New Year swap-in) | 3/3/3/4/4 | 17 |
+| Small savings rates Jan-Mar 2027 (not announced yet, ~31 Dec) | 2/3/3/3/3 | 14 |
+No bigger money story today; the WEEK_PLAN topic stays (card spending peaks in the Christmas/New Year sale week).
+Never-repeat check: old Day 5 (credit card minimum due) is a different lesson (byaaj on unpaid balance); no script covers the interest-free period / bill-date mechanism.
+
+Evidence: vidIQ (IN, 20 Dec, WEEK_PLAN; no vidIQ call today): "credit card interest explained" ~41k/month (+95.8%), "credit card interest free period explained" ~4.5k, "credit card grace period" ~3.9k; BankBazaar "credit card interest free period calculation" (statement 24 Mar, due 10 May: 47 days max, 18 days min — same mechanism).
+Sources: RBI Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions, 2022 (RBI/2022-23/92, 21 Apr 2022, updated 7 Mar 2024; rbi.org.in id=12300): MITC must show "Interest free (grace) period - illustrated with examples" (para 30(a)(5)); MITC must explain the interest-free credit period is suspended if the balance is not paid (9(b)(iii)); FAQ: interest-free period lost and interest may be levied from the transaction date; cardholder can change the billing cycle at least once (10(f)). Example dates are assumptions ("maan lo").
+Voice clarity check (independent): Picsart 0 credits (resets 29 Dec) -> ElevenLabs Scribe (speech-to-text) on both halves: every word heard as written (numbers as digits).
