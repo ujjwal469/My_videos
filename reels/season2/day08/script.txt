@@ -1,0 +1,42 @@
+Reel 8 — FD par TDS kyun kat-ta hai: byaaj ₹60,000, haath mein ₹54,000 — 44.0 s — Instagram only, 26 Dec 2026 18:00 IST
+Cast: Gullu (narrator, Krish wDWBkGduwZWh8SMaxiZ2), Priya (Sia ryIIztHPLYSJ74ueXxnO), Rahul (Shubham 3aVSYngN97kYGwRG442x). eleven_v3, one generation per line, generations_count 1, nothing cut or sped up.
+Example (maan lo): Priya and Rahul (both under 60, PAN given) have FDs in the same bank. Priya's interest for the year ₹60,000 (> ₹50,000 limit) -> bank deducts 10% TDS = ₹6,000 -> ₹54,000 credited. Rahul's interest ₹40,000 (< limit) -> no TDS (still taxable income, shown on the hisaab card). TDS is credited to Priya's PAN (Form 168, earlier 26AS); in ITR it is adjusted, refund if no tax due. Python: 60,000 x 10% = 6,000; 60,000 - 6,000 = 54,000.
+
+FINAL SCRIPT (voiced, 9 lines, 43.97 s, gaps 0.4 s, 101 words ~2.3 words/s)
+G: [shocked] प्रिया की FD का ब्याज साठ हज़ार, पर हाथ में आए सिर्फ़ चौवन हज़ार!   (frame 0: "BYAAJ ₹60,000... MILE ₹54,000?!" + FD slip ₹60,000 + shocked Priya; notes stack "HAATH: ₹54,000"; stamp "-₹6,000?")
+P: [sad] बैंक ने मेरे छह हज़ार रुपये काट लिए!            (bank; bank SMS "Kata: -₹6,000 (TDS)", coins falling)
+R: [laughs] मेरी FD भी उसी बैंक में, पर एक रुपया नहीं कटा!   (same bank; Rahul's slip ₹40,000 "KATA: ₹0" + tick)
+P: [confused] तो फिर, सिर्फ़ मेरा ही क्यों?               (both + "?"; "SIRF PRIYA KA KYUN?")
+G: पचास हज़ार से ज़्यादा ब्याज पर, बैंक पहले ही दस percent काट लेता है।   (first explaining line at 16.3 s; bars ₹40,000 vs ₹60,000 with the ₹50,000 limit line, NO CUT / CUT!; "₹60,000 ka 10% = ₹6,000"; "ISE KEHTE HAIN: TDS" + "TDS = paisa milne se pehle kata tax")
+G: [excited] पर ये छह हज़ार गए नहीं, सरकार के पास प्रिया के नाम जमा हैं!   (aha: coins + cross; coins fly into "SARKAAR" building; "PRIYA KE NAAM: ₹6,000")
+G: Tax ना बने, तो ITR भरने पर ये वापस मिलते हैं।          ("PRIYA KA TAX: banta hai ₹0 / TDS kata ₹6,000"; "ITR = saal ka tax form"; ITR refund -> Priya cheering, "WAPAS ₹6,000")
+G: आज की सीख: FD पर कटा TDS, extra tax नहीं है।            (hisaab card: FD byaaj ₹60,000 / TDS 10% (pehle kata) -₹6,000 / Haath mein ₹54,000; notes: limit ₹50,000 saal ek bank, senior ₹1 lakh; Rahul ka byaaj bhi income hai; PAN diya ho to 10%, Source Income Tax Dept)
+G: [excited] ये video उस दोस्त को भेजो, जिसकी FD पर TDS कटा है!   (share screen; nothing after)
+Voiced but not used (too long, first version 52.6 s): "इसे TDS कहते हैं: पैसा मिलने से पहले ही कटा tax." (shown on screen instead), longer versions of Rahul, limit, ITR, aha and seekh lines; "फिर सिर्फ़ मेरा ही क्यों?" (recognizer heard "फिर" as "पर" -> re-voiced once as "तो फिर, ...", heard as written).
+
+Words explained on the spot: TDS = "paisa milne se pehle kata tax" (on screen, big, at 20 s), ITR = "saal ka tax form" (on screen), limit = ₹50,000 saal ka kul byaaj ek bank mein (spoken + on screen), refund = "wapas milte hain".
+Numbers spoken: ₹60,000 / ₹54,000 / ₹6,000 (one tally, all on screen), ₹50,000 limit, 10%. No mental maths (10% = ₹6,000 shown as a box).
+Not advice: no "karo / mat karo"; no Form 15G/121 suggestion in the video; seekh is a fact.
+
+DRAFTS (score /5: hook in 1.5 s, one idea, story in order, 15-year-old test, no advice, fits 40-45 s, 0-15 s = only story)
+| Draft | Idea | Scores | Total |
+|---|---|---|---|
+| A (CHOSEN) | Priya ₹60,000 -> ₹54,000; Rahul same bank ₹0 cut; "phir mera kyun?" -> ₹50,000 limit, 10% pehle -> aha "gaye nahi, Priya ke naam jama" -> ITR refund if no tax | 5/5/5/5/5/5/4 | 34 |
+| B | Only Priya, explains Section 393/194A + Form 15G/15H step by step | 4/3/4/3/3/4/2 | 23 (form = advice-like, lecture early) |
+| C | Analogy: TDS = "tax ka advance booking", Priya books a train ticket early | 3/4/3/4/5/4/3 | 26 (analogy + story = two ideas) |
+15-year-old test: removed "source", "deduct", "Section 393", "Form 15G"; TDS defined in 6 words on screen; ITR in 4 words on screen.
+Length: first full voice 52.6 s -> Rahul/limit/ITR/aha/seekh re-voiced shorter, TDS-definition line moved to screen -> 43.97 s; pauses 0.4 s kept, voice never cut or sped up.
+
+TOPIC TABLE (searched now / new to viewer / relatable / one clear idea with visual why / 15-year-old, 1-5; +3 bill-shock bonus)
+| Candidate | Scores | Total |
+|---|---|---|
+| FD par TDS (WINNER, WEEK_PLAN 26 Dec, guide Next topic #9; new Income-tax Act 2025 renamed the rule to Section 393 — many 2026 "TDS on FD new rules" articles) | 4/4/4/5/4 +3 | 24 |
+| Bank minimum-balance charges (WEEK_PLAN 27 Dec) | 3/3/4/4/5 +3 | 22 |
+| Rule of 72 (New Year swap-in) | 3/3/3/4/4 | 17 |
+| Emergency fund | 2/3/4/3/4 | 16 |
+| Small savings rates Jan-Mar 2027 (not announced yet, ~31 Dec) | 2/3/3/3/3 | 14 |
+No bigger money story today. Never-repeat check: old Day 3 (belated ITR) mentioned salary TDS refund only as a side line; no script explains TDS on FD interest.
+
+Evidence: WEEK_PLAN (20 Dec) + web search 26 Dec: Ujjivan SFB "Section 194A, now Section 393(1): TDS on FD and RD interest explained"; Free Press Journal / Moneylife "TDS on bank interest — new tax law brings clarity without changing rules"; Tribune / Taxscan "banks to deduct TDS on interest income beyond ₹50,000 a year"; legaldev "FD TDS rules 2026". vidIQ not called (0 credits on 24 Dec).
+Sources: Income Tax Department, FAQs on Tax Deducted at Source (incometaxindia.gov.in): no TDS on time-deposit interest by a banking company where it "does not exceed Rs 50,000 (for all type of payee except resident senior citizen)" / "Rs 1,00,000 (if payee is resident senior citizen)" — Section 393(1), Table S. No. 5(ii), Income-tax Act 2025; TDS credit as per Form 168. Ujjivan Small Finance Bank explainer: rate 10% with valid PAN; threshold per financial year, all FD/RD interest in one bank aggregated; TDS claimed as credit in the return, refund if liability nil.
+Voice clarity check (independent): Picsart 0 credits (resets 29 Dec) -> ElevenLabs Scribe on both halves: every word heard as written except "फिर" (heard "पर") -> that line re-voiced once ("तो फिर, सिर्फ़ मेरा ही क्यों?") and re-checked alone: heard as written.
