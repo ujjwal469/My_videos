@@ -1,0 +1,22 @@
+MG1 — Motion-graphics Reel (no characters): RBI digital fraud compensation from 1 Jan 2027 — 34.4 s — made 25 Dec 2026 in the owner's live session ("koi character nahi, 30-35 sec, strong hook, finance channels ka pattern"). Not scheduled.
+Voice: narrator voice Krish (wDWBkGduwZWh8SMaxiZ2), eleven_v3, one take per line, nothing cut or sped up; gaps 0.35 s. No character on screen: dark grid backgrounds, kinetic text, UPI phone screens, countdown ring, % bar, rupee counter, checklist, lock, hisaab card.
+
+FINAL SCRIPT (7 lines, ~70 words, 34.4 s)
+1. [excited] एक जनवरी से, online fraud का पैसा बैंक वापस देगा! पर सिर्फ़ पाँच दिन का time है।   (frame 0: "1 JAN 2027 SE / FRAUD KA PAISA / WAPAS?!" + refund phone +₹17,000; "RBI RULE" stamp; red 5-DIN countdown ring)
+2. मान लो, UPI fraud में बीस हज़ार रुपये कट गए।                    (UPI payment ₹20,000 -> DEBITED -₹20,000, FRAUD! stamp)
+3. RBI का नया rule: नुकसान का पचासी percent वापस, यानी सत्रह हज़ार।  (RBI badge + building; ₹20,000 bar fills 85% green; counter ₹0 -> ₹17,000)
+4. ज़्यादा से ज़्यादा, पच्चीस हज़ार तक।                              (MAX ₹25,000 card; "Nuksaan ₹50,000 tak ho tabhi", "85% ya ₹25,000 — jo kam ho")
+5. शर्त: पाँच दिन के अंदर, बैंक को भी बताना है, और उन्नीस सौ तीस पर भी।  (checklist 1 5 DIN / 2 BANK / 3 1930 / cybercrime.gov.in; "Phir bank 5 din mein paisa deta hai")
+6. और ये मदद, ज़िंदगी में सिर्फ़ एक बार मिलेगी।                      (lock; "SIRF 1 BAAR"; hisaab card Nuksaan ₹20,000 / Wapas ₹17,000 / Report 5 din; maan lo; Source RBI)
+7. [excited] ये video उस दोस्त को भेजो, जो रोज़ UPI करता है!          (share screen)
+Dropped for length: "फिर बैंक को, पाँच दिन में पैसा देना होगा।" (kept on screen); first take of line 6 with [serious] was 5.7 s -> re-voiced shorter.
+
+HOOK PATTERN (from the competitor research, 25 Dec): news-peg date + money back + deadline ("1 Jan se ... paisa wapas ... par sirf 5 din") = patterns "authority vs you / hidden benefit" + "number shock" + "deadline FOMO"; hook text on screen at frame 0, spoken by 0.24 s; the answer is named in the first line (shortsfast faceless-shorts guidance).
+Hooks considered: A (CHOSEN) "1 January se online fraud ka paisa bank wapas dega, par sirf 5 din ka time hai" — curiosity + benefit + deadline; B "Online fraud hua? 5 din ke andar ye kiya toh ₹25,000 tak wapas" — sounds like advice ("ye karo"), rejected; C "₹20,000 gaye, ₹17,000 wapas — kaise?" — good contrast but needs the example first.
+
+FACTS (verified at the official source):
+RBI (Commercial Banks – Responsible Business Conduct) Third Amendment Directions, 2026, RBI/2026-27/167, DOR.MCS.REC.No.130/01-01-032/2026-27, 24 Jun 2026, para 76T (rbi.org.in NotificationUser.aspx?Id=13543): bona fide individual victim, gross loss up to ₹50,000 from fraudulent electronic banking transactions; compensation 85% of net loss or ₹25,000, whichever is less; once in a lifetime; report on NCRP / 1930 and to the bank within five calendar days; bank pays within five calendar days of the application; applies to transactions on or after 1 Jan 2027, compensation for frauds up to one year after that date. Governor's Statement 6 Feb 2026 (proposal, up to ₹25,000).
+News coverage: Business Today 7 Dec 2026 ("85% back on losses up to ₹50,000 but only once in your life"), The Federal (who can claim), Outlook Money 21 Dec 2026 (January 2027 money changes).
+Sums (Python): 20,000 x 0.85 = 17,000 < 25,000 cap -> ₹17,000.
+Clarity check: Picsart 0 credits -> ElevenLabs Scribe on both halves (tmp-voice-check mg1_h1/h2.mp3): every word heard as written.
+Checks: 1080x1920, 34.4 s, background change every ~1.5-3 s (7 shots / 16 backgrounds), 56 SFX events, music reused, loudnorm -15, blackdetect/freezedetect clean; fixed: missing ✓ glyph (drawn tick), FRAUD stamp over captions, small hook phone, empty first frames of RBI and MAX shots.
